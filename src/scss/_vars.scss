@@ -1,0 +1,22 @@
+:root {
+  // base
+  --content-width: 1592px;
+  --container-offset: 16px;
+  --container-width: var(--content-width);
+
+  // fonts
+  --font-family: "Manrope", sans-serif;
+  --second-family: "Montserrat", sans-serif;
+  --third-family: "Inter", sans-serif;
+
+  // colors
+
+  --beg: #fff3e5;
+  --dark-green: #424439;
+  --light-beg: #c5a46e;
+  --dark-grey: #202020;
+  --dark-beg: #c17d3e;
+  --medium-grey: #2a2a2a;
+  --white: #fff;
+  --light-grey: #595959;
+}
