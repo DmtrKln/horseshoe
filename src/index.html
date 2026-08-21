@@ -7,65 +7,148 @@
       @include('partials/header.html')
       <main class="main">
         <section class="bunnert">
-          <div class="container">
+          <div class="container bunnert">
             <div
               class="bunnert__wrapp"
-              style="background-image: url(img/main/bunnert.png)"
+              style="
+                background:
+                  linear-gradient(180deg, rgba(0, 0, 0, 0) 9.46%, #000 91.11%),
+                  url(img/main/bunnert.png);
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-position: center;
+              "
             >
-              <img src="img/main/bunnert.png" alt="" />
-
-              <a href="tel:83812672025">+7 (3812) 67-20-25</a>
-              <div class="bunnert__title">
-                <h1>
-                  Добро пожаловать в <br />
-                  гостиницу «Подкова»
-                </h1>
-                <p>
-                  Уют и благородство сибирского гостеприимства в самом сердце
-                  города. Идеальное сочетание классических традиций и
-                  современного комфорта.
-                </p>
-              </div>
-              <button class="bunnert__book-btn btn-reset">
-                <span>ЗАБРОНИРОВАТЬ НОМЕР</span
-                ><svg
-                  width="16"
-                  height="16"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    d="M3.33282 8.00002H12.6672M8.00002 12.6672L12.6672 8.00002L8.00002 3.33282"
-                    stroke="white"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                  />
-                </svg>
-              </button>
-
-              <div class="bunnert__book-now">
-                <div class="bunnert__book-now-title">
-                  <svg
-                    width="18"
-                    height="18"
-                    viewBox="0 0 18 18"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M6 1.499V4.5M12 1.499V4.5M2.25 7.5h13.5M3.75 3h10.5c.828 0 1.5.671 1.5 1.5v10.5c0 .828-.672 1.5-1.5 1.5H3.75c-.828 0-1.5-.672-1.5-1.5V4.5c0-.829.672-1.5 1.5-1.5Z"
-                      stroke="#C5A46E"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                    />
-                  </svg>
-                  <p>Забронировать номер сейчас</p>
+              <div class="bunnert__content">
+                <div class="bunnert__text">
+                  <div class="bunnert__top">
+                    <h1 class="bunnert__title">
+                      Комплексный монтаж и пусконаладка оборудования
+                    </h1>
+                    <p class="bunnert__desc">
+                      От заливки фундаментов до сдачи агрегатов под нагрузку.
+                      Ваш надежный партнер для тяжелой промышленности.
+                    </p>
+                  </div>
+                  <a href="#" class="bunnert__btn">
+                    <span>Узнать больше</span>
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M3.33282 7.99999H12.6672M8.00002 12.6672L12.6672 7.99999L8.00002 3.33279"
+                        stroke="#1A6CFF"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </a>
                 </div>
-                <div class="bunnert__book-now-table">
-                  <div class="bunnert__book-now-column">
-                    <h4>Выбор отеля</h4>
-                    <button class="bunnert__field btn-reset" type="button">
+                <div class="bunnert__badge">
+                  <p class="bunnert__badge-num">15+ ЛЕТ</p>
+                  <p class="bunnert__badge-text">
+                    Опыт работы в тяжелой индустрии
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="advantages">
+          <div class="container">
+            <div class="advantages__wrapp">
+              <a href="#" class="advantages__card">
+                <div class="advantages__info">
+                  <h3 class="advantages__num">450+ проектов</h3>
+                  <p class="advantages__desc">
+                    Успешный монтаж турбин, прессов, прокатных станов и доменных
+                    печей по всей стране.
+                  </p>
+                </div>
+                <div class="advantages__bottom">
+                  <img
+                    src="img/icons/advantages.png"
+                    alt=""
+                    class="advantages__img"
+                  />
+                  <span class="advantages__arrow" aria-label="Подробнее">
+                    <svg
+                      width="18"
+                      height="18"
+                      viewBox="0 0 18 18"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M3.74951 8.99999H14.2507M9.00011 14.2506L14.2507 8.99999L9.00011 3.74939"
+                        stroke="white"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </a>
+              <a href="#" class="advantages__card">
+                <div class="advantages__info">
+                  <h3 class="advantages__num">100% гарантия</h3>
+                  <p class="advantages__desc">
+                    Полный комплекс разрешительной документации, допуски СРО
+                    первого уровня и строгий контроль качества СМР.
+                  </p>
+                </div>
+                <div class="advantages__bottom">
+                  <span class="advantages__arrow" aria-label="Подробнее">
+                    <svg
+                      width="18"
+                      height="18"
+                      viewBox="0 0 18 18"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M3.74951 8.99999H14.2507M9.00011 14.2506L14.2507 8.99999L9.00011 3.74939"
+                        stroke="white"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </section>
+        <section class="solutions">
+          <div class="container">
+            <div class="solutions__wrapp">
+              <div class="solutions__head">
+                <h2 class="solutions__title">
+                  Комплексные промышленные решения
+                </h2>
+                <a href="#" class="solutions__all">Все услуги</a>
+              </div>
+              <div class="solutions__cards">
+                <a href="#" class="solutions__card">
+                  <img
+                    src="img/main/solutions.png"
+                    alt=""
+                    class="solutions__img"
+                  />
+                  <div class="solutions__body">
+                    <h3 class="solutions__card-title">
+                      Монтаж и демонтаж оборудования
+                    </h3>
+                    <p class="solutions__card-desc">
+                      Монтаж металлорежущего и кузнечно-прессового оборудования,
+                      установка обрабатывающих центров с ЧПУ и литейных линий.
+                    </p>
+                    <span class="solutions__more">
+                      Подробнее
                       <svg
                         width="16"
                         height="16"
@@ -74,759 +157,339 @@
                         xmlns="http://www.w3.org/2000/svg"
                       >
                         <path
-                          d="M6.667 8h2.666M6.667 5.333h2.666M9.333 14v-2a1.333 1.333 0 0 0-2.666 0v2M4 6.667H2.666A1.333 1.333 0 0 0 1.333 8v4.667A1.333 1.333 0 0 0 2.666 14h10.667a1.333 1.333 0 0 0 1.334-1.333V6a1.333 1.333 0 0 0-1.334-1.333H12M4 14V3.333A1.333 1.333 0 0 1 5.333 2h5.334A1.333 1.333 0 0 1 12 3.333V14"
-                          stroke="white"
-                          stroke-width="1.5"
-                          stroke-linecap="round"
-                        /></svg
-                      ><span>Подкова Премиум (Центр)</span
-                      ><svg
-                        width="14"
-                        height="14"
-                        viewBox="0 0 14 14"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          d="M3.5 5.25 7 8.75l3.5-3.5"
-                          stroke="#C5A46E"
-                          stroke-width="2"
-                          stroke-linecap="round"
-                        />
-                      </svg>
-                    </button>
-                    <div class="bunnert__dropdown">
-                      <ul>
-                        <li class="selected">
-                          <span>Подкова Премиум (Центр)</span
-                          ><svg
-                            width="14"
-                            height="14"
-                            viewBox="0 0 14 14"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                          >
-                            <path
-                              d="M11.666 3.5 5.25 9.916 2.334 7"
-                              stroke="#C5A46E"
-                              stroke-width="2"
-                              stroke-linecap="round"
-                            />
-                          </svg>
-                        </li>
-                        <li>
-                          <span>Подкова Люкс (Набережная)</span
-                          ><svg
-                            width="14"
-                            height="14"
-                            viewBox="0 0 14 14"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                          >
-                            <path
-                              d="M11.666 3.5 5.25 9.916 2.334 7"
-                              stroke="#C5A46E"
-                              stroke-width="2"
-                              stroke-linecap="round"
-                            />
-                          </svg>
-                        </li>
-                        <li>
-                          <span>Подкова Бизнес (Аэропорт)</span
-                          ><svg
-                            width="14"
-                            height="14"
-                            viewBox="0 0 14 14"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                          >
-                            <path
-                              d="M11.666 3.5 5.25 9.916 2.334 7"
-                              stroke="#C5A46E"
-                              stroke-width="2"
-                              stroke-linecap="round"
-                            />
-                          </svg>
-                        </li>
-                        <li>
-                          <span>Подкова Стандарт (Вокзал)</span
-                          ><svg
-                            width="14"
-                            height="14"
-                            viewBox="0 0 14 14"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                          >
-                            <path
-                              d="M11.666 3.5 5.25 9.916 2.334 7"
-                              stroke="#C5A46E"
-                              stroke-width="2"
-                              stroke-linecap="round"
-                            />
-                          </svg>
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-                  <div class="bunnert__book-now-column">
-                    <h4>Заезд</h4>
-                    <button class="bunnert__field btn-reset" type="button">
-                      <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 16 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          d="M10.667 1.333V4M5.333 1.333V4M2 6.667h12M3.333 2.667h9.334c.736 0 1.333.597 1.333 1.333v9.333c0 .737-.597 1.334-1.333 1.334H3.333A1.333 1.333 0 0 1 2 13.333V4c0-.736.597-1.333 1.333-1.333Z"
-                          stroke="white"
-                          stroke-width="1.5"
-                          stroke-linecap="round"
-                        /></svg
-                      ><span>12 Октября, 2024</span
-                      ><svg
-                        width="14"
-                        height="14"
-                        viewBox="0 0 14 14"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          d="M3.5 5.25 7 8.75l3.5-3.5"
-                          stroke="#C5A46E"
-                          stroke-width="2"
-                          stroke-linecap="round"
-                        />
-                      </svg>
-                    </button>
-                    <div class="bunnert__dropdown">
-                      <div
-                        class="bunnert__calendar"
-                        data-calendar
-                        data-selected="12 Октября, 2024"
-                      ></div>
-                    </div>
-                  </div>
-                  <div class="bunnert__book-now-column">
-                    <h4>Выезд</h4>
-                    <button class="bunnert__field btn-reset" type="button">
-                      <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 16 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          d="M10.667 1.333V4M5.333 1.333V4M2 6.667h12M3.333 2.667h9.334c.736 0 1.333.597 1.333 1.333v9.333c0 .737-.597 1.334-1.333 1.334H3.333A1.333 1.333 0 0 1 2 13.333V4c0-.736.597-1.333 1.333-1.333Z"
-                          stroke="white"
-                          stroke-width="1.5"
-                          stroke-linecap="round"
-                        /></svg
-                      ><span>19 Октября, 2024</span
-                      ><svg
-                        width="14"
-                        height="14"
-                        viewBox="0 0 14 14"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          d="M3.5 5.25 7 8.75l3.5-3.5"
-                          stroke="#C5A46E"
-                          stroke-width="2"
-                          stroke-linecap="round"
-                        />
-                      </svg>
-                    </button>
-                    <div class="bunnert__dropdown">
-                      <div
-                        class="bunnert__calendar"
-                        data-calendar
-                        data-selected="19 Октября, 2024"
-                      ></div>
-                    </div>
-                  </div>
-                  <div class="bunnert__book-now-column">
-                    <h4>Количество гостей</h4>
-                    <button class="bunnert__field btn-reset" type="button">
-                      <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 16 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          d="M11.333 14v-1.333A2.667 2.667 0 0 0 8.667 10H3.333a2.667 2.667 0 0 0-2.666 2.667V14M6 7.333A2.667 2.667 0 1 0 6 2a2.667 2.667 0 0 0 0 5.333ZM15.333 14v-1.333a2.667 2.667 0 0 0-2-2.578M10.667 2.087a2.667 2.667 0 0 1 0 5.166"
-                          stroke="white"
+                          d="M3.333 8h9.334M8 3.333 12.667 8 8 12.667"
+                          stroke="currentColor"
                           stroke-width="1.5"
                           stroke-linecap="round"
                           stroke-linejoin="round"
-                        /></svg
-                      ><span>2 взрослых, 1 ребёнок</span
-                      ><svg
-                        width="14"
-                        height="14"
-                        viewBox="0 0 14 14"
+                        />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="#" class="solutions__card">
+                  <img
+                    src="img/main/solutions.png"
+                    alt=""
+                    class="solutions__img"
+                  />
+                  <div class="solutions__body">
+                    <h3 class="solutions__card-title">
+                      Монтаж и демонтаж оборудования
+                    </h3>
+                    <p class="solutions__card-desc">
+                      Монтаж металлорежущего и кузнечно-прессового оборудования,
+                      установка обрабатывающих центров с ЧПУ и литейных линий.
+                    </p>
+                    <span class="solutions__more">
+                      Подробнее
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 16 16"
                         fill="none"
                         xmlns="http://www.w3.org/2000/svg"
                       >
                         <path
-                          d="M3.5 5.25 7 8.75l3.5-3.5"
-                          stroke="#C5A46E"
-                          stroke-width="2"
+                          d="M3.333 8h9.334M8 3.333 12.667 8 8 12.667"
+                          stroke="currentColor"
+                          stroke-width="1.5"
                           stroke-linecap="round"
+                          stroke-linejoin="round"
                         />
                       </svg>
-                    </button>
-                    <div class="bunnert__dropdown">
-                      <ul>
-                        <li>
-                          <span>1 взрослый</span
-                          ><svg
-                            width="14"
-                            height="14"
-                            viewBox="0 0 14 14"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                          >
-                            <path
-                              d="M11.666 3.5 5.25 9.916 2.334 7"
-                              stroke="#C5A46E"
-                              stroke-width="2"
-                              stroke-linecap="round"
-                            />
-                          </svg>
-                        </li>
-                        <li>
-                          <span>2 взрослых</span
-                          ><svg
-                            width="14"
-                            height="14"
-                            viewBox="0 0 14 14"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                          >
-                            <path
-                              d="M11.666 3.5 5.25 9.916 2.334 7"
-                              stroke="#C5A46E"
-                              stroke-width="2"
-                              stroke-linecap="round"
-                            />
-                          </svg>
-                        </li>
-                        <li class="selected">
-                          <span>2 взрослых, 1 ребёнок</span
-                          ><svg
-                            width="14"
-                            height="14"
-                            viewBox="0 0 14 14"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                          >
-                            <path
-                              d="M11.666 3.5 5.25 9.916 2.334 7"
-                              stroke="#C5A46E"
-                              stroke-width="2"
-                              stroke-linecap="round"
-                            />
-                          </svg>
-                        </li>
-                        <li>
-                          <span>2 взрослых, 2 ребёнка</span
-                          ><svg
-                            width="14"
-                            height="14"
-                            viewBox="0 0 14 14"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                          >
-                            <path
-                              d="M11.666 3.5 5.25 9.916 2.334 7"
-                              stroke="#C5A46E"
-                              stroke-width="2"
-                              stroke-linecap="round"
-                            />
-                          </svg>
-                        </li>
-                      </ul>
-                    </div>
+                    </span>
                   </div>
-                  <button class="bunnert__show-availability btn-reset">
-                    <span>ПОКАЗАТЬ НАЛИЧИЕ</span
-                    ><svg
-                      width="18"
-                      height="18"
-                      viewBox="0 0 18 18"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M8.25 14.25a6 6 0 1 0 0-12 6 6 0 0 0 0 12ZM15.75 15.75l-3.263-3.263"
-                        stroke="#C5A46E"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                      />
-                    </svg>
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        <section class="slider">
-          <div class="container">
-            <div class="slider__wrapp swiper">
-              <div class="swiper-wrapper">
-                <div class="slider__slide swiper-slide">
-                  <div class="slider__left">
-                    <div class="slider__desc">
-                      <h2>Аренда жилья на ул. Малунцева д. 15</h2>
-                      <p>
-                        Уютные номера с продуманным дизайном и вниманием к
-                        каждой детали на улице Малунцева. Каждый элемент
-                        пространства создан для вашего комфорта, спокойного
-                        отдыха и ощущения настоящего гостеприимства.
-                      </p>
-                    </div>
-                    <a class="slider__link-desc" href="#">Посмотреть номера</a>
-                  </div>
-                  <div class="slider__right">
-                    <img src="img/main/slide.png" alt="" />
-                    <a class="slider__link-mobile" href="#"
-                      >Посмотреть номера</a
-                    >
-                  </div>
-                </div>
-                <div class="slider__slide swiper-slide">
-                  <div class="slider__left">
-                    <div class="slider__desc">
-                      <h2>Аренда жилья на ул. Малунцева д. 15</h2>
-                      <p>
-                        Уютные номера с продуманным дизайном и вниманием к
-                        каждой детали на улице Малунцева. Каждый элемент
-                        пространства создан для вашего комфорта, спокойного
-                        отдыха и ощущения настоящего гостеприимства.
-                      </p>
-                    </div>
-                    <a class="slider__link-desc" href="#">Посмотреть номера</a>
-                  </div>
-                  <div class="slider__right">
-                    <img src="img/main/slide.png" alt="" />
-                    <a class="slider__link-mobile" href="#"
-                      >Посмотреть номера</a
-                    >
-                  </div>
-                </div>
-                <div class="slider__slide swiper-slide">
-                  <div class="slider__left">
-                    <div class="slider__desc">
-                      <h2>Аренда жилья на ул. Малунцева д. 15</h2>
-                      <p>
-                        Уютные номера с продуманным дизайном и вниманием к
-                        каждой детали на улице Малунцева. Каждый элемент
-                        пространства создан для вашего комфорта, спокойного
-                        отдыха и ощущения настоящего гостеприимства.
-                      </p>
-                    </div>
-                    <a class="slider__link-desc" href="#">Посмотреть номера</a>
-                  </div>
-                  <div class="slider__right">
-                    <img src="img/main/slide.png" alt="" />
-                    <a class="slider__link-mobile" href="#"
-                      >Посмотреть номера</a
-                    >
-                  </div>
-                </div>
-                <div class="slider__slide swiper-slide">
-                  <div class="slider__left">
-                    <div class="slider__desc">
-                      <h2>Аренда жилья на ул. Малунцева д. 15</h2>
-                      <p>
-                        Уютные номера с продуманным дизайном и вниманием к
-                        каждой детали на улице Малунцева. Каждый элемент
-                        пространства создан для вашего комфорта, спокойного
-                        отдыха и ощущения настоящего гостеприимства.
-                      </p>
-                    </div>
-                    <a class="slider__link-desc" href="#">Посмотреть номера</a>
-                  </div>
-                  <div class="slider__right">
-                    <img src="img/main/slide.png" alt="" />
-                    <a class="slider__link-mobile" href="#"
-                      >Посмотреть номера</a
-                    >
-                  </div>
-                </div>
-              </div>
-              <div class="slider__pagination"></div>
-            </div>
-          </div>
-        </section>
-        <section class="about">
-          <div class="container">
-            <div class="about__wrapp">
-              <img src="img/main/about.png" alt="" class="about__left" />
-              <div class="about__right">
-                <h2>О нас</h2>
-                <div class="about__desc">
-                  <p>
-                    Гостиница «Подкова» расположена в самом центре города, в
-                    восьми километрах от аэропорта и в семи от железнодорожного
-                    вокзала, а также в пешей доступности от набережной,
-                    ресторанов и торговых комплексов!
-                  </p>
-                  <p>
-                    У нас можно отвлечься от повседневной суеты, остановиться во
-                    время рабочей командировки, устроить «медовый месяц» или
-                    просто отдохнуть с друзьями.
-                  </p>
-                  <p>
-                    В комплексе «Подкова» работает ресторан: вы можете пообедать
-                    на бизнес-ланче или заказать ужин в номер. Также к Вашим
-                    услугам караоке-холл и конференц-зал.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        <section class="line">
-          <div class="container">
-            <div class="line__wrapp">
-              <div class="line__card">
-                <div class="line__svg">
-                  <svg
-                    width="18"
-                    height="18"
-                    viewBox="0 0 18 18"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M9.45072 16.3501C10.8456 15.1455 14.9994 11.2452 14.9994 7.50007C14.9994 5.90862 14.3673 4.38236 13.2422 3.25703C12.1171 2.13171 10.5912 1.49951 9.00001 1.49951C7.40887 1.49951 5.8829 2.13171 4.75779 3.25703C3.63269 4.38236 3.00061 5.90862 3.00061 7.50007C3.00061 11.2452 7.15445 15.1455 8.54931 16.3501C8.67925 16.4479 8.83743 16.5007 9.00001 16.5007C9.16259 16.5007 9.32077 16.4479 9.45072 16.3501Z"
-                      stroke="#C5A46E"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                    />
-                  </svg>
-                </div>
-                <p>
-                  Удобное <br />
-                  расположение
-                </p>
-              </div>
-              <div class="line__card">
-                <div class="line__svg">
-                  <svg
-                    width="18"
-                    height="18"
-                    viewBox="0 0 18 18"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <g clip-path="url(#clip0_33_48)">
-                      <path
-                        d="M14.2504 12.7505H15.7505C16.2006 12.7505 16.5006 12.4505 16.5006 12.0005V9.75049C16.5006 9.07549 15.9755 8.47549 15.3755 8.32549C14.0254 7.95049 12.0002 7.50049 12.0002 7.50049C12.0002 7.50049 11.0252 6.45049 10.3501 5.77549C9.97507 5.47549 9.52503 5.25049 8.99999 5.25049H3.74957C3.29953 5.25049 2.9245 5.55049 2.69949 5.92549L1.6494 8.10049C1.55008 8.39016 1.49939 8.69427 1.49939 9.00049V12.0005C1.49939 12.4505 1.79941 12.7505 2.24945 12.7505H3.74957M14.2504 12.7505C14.2504 13.5789 13.5788 14.2505 12.7503 14.2505C11.9218 14.2505 11.2502 13.5789 11.2502 12.7505M14.2504 12.7505C14.2504 11.9221 13.5788 11.2505 12.7503 11.2505C11.9218 11.2505 11.2502 11.9221 11.2502 12.7505M3.74957 12.7505C3.74957 13.5789 4.4212 14.2505 5.24969 14.2505C6.07818 14.2505 6.74981 13.5789 6.74981 12.7505M3.74957 12.7505C3.74957 11.9221 4.4212 11.2505 5.24969 11.2505C6.07818 11.2505 6.74981 11.9221 6.74981 12.7505M11.2502 12.7505H6.74981"
-                        stroke="#C5A46E"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                      />
-                    </g>
-                    <defs>
-                      <clipPath id="clip0_33_48">
-                        <rect width="18" height="18" fill="white" />
-                      </clipPath>
-                    </defs>
-                  </svg>
-                </div>
-                <p>Парковка</p>
-              </div>
-              <div class="line__card">
-                <div class="line__svg">
-                  <svg
-                    width="17"
-                    height="16"
-                    viewBox="0 0 17 16"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M11.5008 14.5V13C11.5008 12.2044 11.1847 11.4413 10.6221 10.8787C10.0594 10.3161 9.29631 10 8.5006 10H4.00024C3.20453 10 2.4414 10.3161 1.87875 10.8787C1.3161 11.4413 1 12.2044 1 13V14.5M11.5008 1.09595C12.1442 1.26272 12.714 1.6384 13.1207 2.16399C13.5275 2.68959 13.7482 3.33536 13.7482 3.99995C13.7482 4.66453 13.5275 5.3103 13.1207 5.8359C12.714 6.3615 12.1442 6.73717 11.5008 6.90395M16.0012 14.4999V12.9999C16.0007 12.3352 15.7794 11.6895 15.3722 11.1641C14.9649 10.6388 14.3947 10.2636 13.751 10.0974M9.25066 4C9.25066 5.65685 7.90741 7 6.25042 7C4.59343 7 3.25018 5.65685 3.25018 4C3.25018 2.34315 4.59343 1 6.25042 1C7.90741 1 9.25066 2.34315 9.25066 4Z"
-                      stroke="#C5A46E"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                    />
-                  </svg>
-                </div>
-                <p>
-                  Квалифицированный <br />
-                  персонал
-                </p>
-              </div>
-              <div class="line__card">
-                <div class="line__svg">
-                  <svg
-                    width="17"
-                    height="17"
-                    viewBox="0 0 17 17"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M14.5029 1.00146V4.00135M16.003 2.50141H13.0028M7.76509 1.61227C7.79723 1.44023 7.88853 1.28485 8.02318 1.17303C8.15784 1.06121 8.32736 1 8.5024 1C8.67744 1 8.84696 1.06121 8.98162 1.17303C9.11627 1.28485 9.20757 1.44023 9.23971 1.61227L10.028 5.78061C10.084 6.07696 10.228 6.34955 10.4413 6.5628C10.6546 6.77606 10.9272 6.92008 11.2236 6.97606L15.3925 7.76428C15.5645 7.79641 15.7199 7.88771 15.8317 8.02234C15.9436 8.15698 16.0048 8.32648 16.0048 8.5015C16.0048 8.67652 15.9436 8.84602 15.8317 8.98066C15.7199 9.1153 15.5645 9.20659 15.3925 9.23872L11.2236 10.0269C10.9272 10.0829 10.6546 10.2269 10.4413 10.4402C10.228 10.6535 10.084 10.926 10.028 11.2224L9.23971 15.3907C9.20757 15.5628 9.11627 15.7182 8.98162 15.83C8.84696 15.9418 8.67744 16.003 8.5024 16.003C8.32736 16.003 8.15784 15.9418 8.02318 15.83C7.88853 15.7182 7.79723 15.5628 7.76509 15.3907L6.97678 11.2224C6.92079 10.926 6.77675 10.6535 6.56347 10.4402C6.35019 10.2269 6.07757 10.0829 5.78118 10.0269L1.61235 9.23872C1.44028 9.20659 1.28488 9.1153 1.17305 8.98066C1.06122 8.84602 1 8.67652 1 8.5015C1 8.32648 1.06122 8.15698 1.17305 8.02234C1.28488 7.88771 1.44028 7.79641 1.61235 7.76428L5.78118 6.97606C6.07757 6.92008 6.35019 6.77606 6.56347 6.5628C6.77675 6.34955 6.92079 6.07696 6.97678 5.78061L7.76509 1.61227ZM4.00207 14.5009C4.00207 15.3293 3.33045 16.0009 2.50195 16.0009C1.67346 16.0009 1.00183 15.3293 1.00183 14.5009C1.00183 13.6725 1.67346 13.001 2.50195 13.001C3.33045 13.001 4.00207 13.6725 4.00207 14.5009Z"
-                      stroke="#C5A46E"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                    />
-                  </svg>
-                </div>
-                <p>Комфорт и чистота</p>
-              </div>
-              <div class="line__card">
-                <div class="line__svg">
-                  <svg
-                    width="17"
-                    height="14"
-                    viewBox="0 0 17 14"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M8.5006 12.25H8.5081M1 3.86474C3.06275 2.01991 5.73313 1 8.5006 1C11.2681 1 13.9385 2.01991 16.0012 3.86474M3.25018 6.89393C4.65226 5.51973 6.5373 4.75 8.5006 4.75C10.4639 4.75 12.3489 5.51973 13.751 6.89393M5.87539 9.57197C6.57643 8.88486 7.51895 8.5 8.5006 8.5C9.48225 8.5 10.4248 8.88486 11.1258 9.57197"
-                      stroke="#C5A46E"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                    />
-                  </svg>
-                </div>
-                <p>Бесплатный Wi-Fi</p>
-              </div>
-              <div class="line__card">
-                <div class="line__svg">
-                  <svg
-                    width="17"
-                    height="17"
-                    viewBox="0 0 17 17"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M6.25 1V2.5M9.25 1V2.5M10.75 5.5C10.9489 5.5 11.1397 5.57902 11.2803 5.71967C11.421 5.86032 11.5 6.05109 11.5 6.25V12.25C11.5 13.0456 11.1839 13.8087 10.6213 14.3713C10.0587 14.9339 9.29565 15.25 8.5 15.25H4C3.20435 15.25 2.44129 14.9339 1.87868 14.3713C1.31607 13.8087 1 13.0456 1 12.25V6.25C1 6.05109 1.07902 5.86032 1.21967 5.71967C1.36032 5.57902 1.55109 5.5 1.75 5.5H12.25C13.0456 5.5 13.8087 5.81607 14.3713 6.37868C14.9339 6.94129 15.25 7.70435 15.25 8.5C15.25 9.29565 14.9339 10.0587 14.3713 10.6213C13.8087 11.1839 13.0456 11.5 12.25 11.5H11.5M3.25 1V2.5"
-                      stroke="#C5A46E"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                    />
-                  </svg>
-                </div>
-                <p>
-                  Тематическое <br />
-                  кафе
-                </p>
-              </div>
-              <div class="line__card">
-                <div class="line__svg">
-                  <svg
-                    width="17"
-                    height="17"
-                    viewBox="0 0 17 17"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M8.5006 4.00024V8.5006L11.5008 10.0007M16.0012 8.5006C16.0012 12.6431 12.6431 16.0012 8.5006 16.0012C4.35813 16.0012 1 12.6431 1 8.5006C1 4.35813 4.35813 1 8.5006 1C12.6431 1 16.0012 4.35813 16.0012 8.5006Z"
-                      stroke="#C5A46E"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                    />
-                  </svg>
-                </div>
-                <p>Поддержка 24 часа</p>
-              </div>
-            </div>
-          </div>
-        </section>
-        <section class="gallery">
-          <div class="container">
-            <div class="gallery__wrapp">
-              <h2>ГАЛЕРЕЯ</h2>
-              <div class="gallery__imgs">
-                <img
-                  class="gallery__img-left"
-                  data-fancybox="gallery"
-                  data-src="img/main/gallery-img.png"
-                  src="img/main/gallery-img.png"
-                  alt=""
-                />
-                <div class="gallery__img-right">
+                </a>
+                <a href="#" class="solutions__card">
                   <img
-                    src="img/main/gallery-img.png"
-                    data-fancybox="gallery"
-                    data-src="img/main/gallery-img.png"
+                    src="img/main/solutions.png"
                     alt=""
+                    class="solutions__img"
                   />
-                  <div class="gallery__img-bottom">
-                    <img
-                      src="img/main/gallery-img.png"
-                      data-src="img/main/gallery-img.png"
-                      data-fancybox="gallery"
-                      alt=""
-                    />
-                    <img
-                      src="img/main/gallery-img.png"
-                      data-src="img/main/gallery-img.png"
-                      data-fancybox="gallery"
-                      alt=""
-                    />
+                  <div class="solutions__body">
+                    <h3 class="solutions__card-title">
+                      Монтаж и демонтаж оборудования
+                    </h3>
+                    <p class="solutions__card-desc">
+                      Монтаж металлорежущего и кузнечно-прессового оборудования,
+                      установка обрабатывающих центров с ЧПУ и литейных линий.
+                    </p>
+                    <span class="solutions__more">
+                      Подробнее
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M3.333 8h9.334M8 3.333 12.667 8 8 12.667"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </svg>
+                    </span>
                   </div>
-                </div>
+                </a>
+                <a href="#" class="solutions__card">
+                  <img
+                    src="img/main/solutions.png"
+                    alt=""
+                    class="solutions__img"
+                  />
+                  <div class="solutions__body">
+                    <h3 class="solutions__card-title">
+                      Монтаж и демонтаж оборудования
+                    </h3>
+                    <p class="solutions__card-desc">
+                      Монтаж металлорежущего и кузнечно-прессового оборудования,
+                      установка обрабатывающих центров с ЧПУ и литейных линий.
+                    </p>
+                    <span class="solutions__more"> Подробнее → </span>
+                  </div>
+                </a>
               </div>
-              <a href="#"
-                ><span>Смотреть все фото</span
-                ><svg
-                  width="16"
-                  height="16"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    d="M3.33276 7.99996H12.6672M7.99996 12.6672L12.6672 7.99996L7.99996 3.33276"
-                    stroke="white"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                  /></svg
-              ></a>
             </div>
           </div>
         </section>
-        <section class="stock">
+        <section class="marquee">
+          <div class="marquee__track">
+            <div class="marquee__group">
+              <span class="marquee__item">Монтаж оборудования</span>
+              <span class="marquee__sep">✦</span>
+              <span class="marquee__item">Пусконаладка</span>
+              <span class="marquee__sep">✦</span>
+              <span class="marquee__item">Допуски СРО</span>
+              <span class="marquee__sep">✦</span>
+              <span class="marquee__item">Такелажные работы</span>
+              <span class="marquee__sep">✦</span>
+              <span class="marquee__item">100% гарантия качества</span>
+              <span class="marquee__sep">✦</span>
+            </div>
+            <div class="marquee__group" aria-hidden="true">
+              <span class="marquee__item">Монтаж оборудования</span>
+              <span class="marquee__sep">✦</span>
+              <span class="marquee__item">Пусконаладка</span>
+              <span class="marquee__sep">✦</span>
+              <span class="marquee__item">Допуски СРО</span>
+              <span class="marquee__sep">✦</span>
+              <span class="marquee__item">Такелажные работы</span>
+              <span class="marquee__sep">✦</span>
+              <span class="marquee__item">100% гарантия качества</span>
+              <span class="marquee__sep">✦</span>
+            </div>
+            <div class="marquee__group" aria-hidden="true">
+              <span class="marquee__item">Монтаж оборудования</span>
+              <span class="marquee__sep">✦</span>
+              <span class="marquee__item">Пусконаладка</span>
+              <span class="marquee__sep">✦</span>
+              <span class="marquee__item">Допуски СРО</span>
+              <span class="marquee__sep">✦</span>
+              <span class="marquee__item">Такелажные работы</span>
+              <span class="marquee__sep">✦</span>
+              <span class="marquee__item">100% гарантия качества</span>
+              <span class="marquee__sep">✦</span>
+            </div>
+            <div class="marquee__group" aria-hidden="true">
+              <span class="marquee__item">Монтаж оборудования</span>
+              <span class="marquee__sep">✦</span>
+              <span class="marquee__item">Пусконаладка</span>
+              <span class="marquee__sep">✦</span>
+              <span class="marquee__item">Допуски СРО</span>
+              <span class="marquee__sep">✦</span>
+              <span class="marquee__item">Такелажные работы</span>
+              <span class="marquee__sep">✦</span>
+              <span class="marquee__item">100% гарантия качества</span>
+              <span class="marquee__sep">✦</span>
+            </div>
+          </div>
+        </section>
+        <section class="projects">
           <div class="container">
-            <div class="stock__wrapp">
-              <div class="stock__top">
-                <div class="stock__title">
-                  <h3>Акции</h3>
-                  <p>Выберите скидку и оформите заказ</p>
-                </div>
-                <div class="stock__arrows">
-                  <button class="stock__arrow-left">
-                    <svg
-                      width="18"
-                      height="18"
-                      viewBox="0 0 18 18"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M11.25 13.5L6.75 9L11.25 4.5"
-                        stroke="#C5A46E"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                      />
-                    </svg>
-                  </button>
-                  <button class="stock__arrow-right">
-                    <svg
-                      width="18"
-                      height="18"
-                      viewBox="0 0 18 18"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M6.75 13.5L11.25 9L6.75 4.5"
-                        stroke="#C5A46E"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                      />
-                    </svg>
-                  </button>
-                </div>
+            <div class="projects__wrapp">
+              <div class="projects__head">
+                <h2 class="projects__title">Реализованные проекты</h2>
+                <a href="#" class="projects__all">Все проекты</a>
               </div>
-              <div class="stock__cards swiper">
+              <div class="projects__slider swiper">
                 <div class="swiper-wrapper">
-                  <a href="#" class="stock__card swiper-slide">
-                    <div class="stock__desc">
-                      <span class="stock__badge">Скидки</span>
-                      <h4>СВАДЕБНЫЙ ПИРОГ</h4>
-                      <p>
-                        Скидка предоставляется для молодоженов и гостей свадьбы
-                        в течение двух дней до и двух дней после свадьбы.
-                      </p>
+                  <a
+                    href="#"
+                    class="projects__card swiper-slide"
+                    style="background-image: url(img/main/bunnert.png)"
+                  >
+                    <div class="projects__content">
+                      <p class="projects__label">Газпром нефть</p>
+                      <h3 class="projects__name">Модернизация стана</h3>
+                      <p class="projects__meta">Масса: 250 т | Срок: 45 дней</p>
+                      <div class="projects__btns"></div>
+                      <p class="projects__tag">Монтаж ЧПУ</p>
+                      <span class="projects__more"> Смотреть проект → </span>
                     </div>
-                    <span class="stock__btn"> Подробнее </span>
                   </a>
-                  <a href="#" class="stock__card swiper-slide">
-                    <div class="stock__desc">
-                      <span class="stock__badge">Скидки</span>
-                      <h4>ТОРТ НА ЮБИЛЕЙ</h4>
-                      <p>
-                        Специальная скидка на торты для юбиляров при заказе за
-                        неделю.
-                      </p>
+                  <a
+                    href="#"
+                    class="projects__card swiper-slide"
+                    style="background-image: url(img/main/bunnert.png)"
+                  >
+                    <div class="projects__content">
+                      <span class="projects__label">НЛМК</span>
+                      <h3 class="projects__name">Модернизация стана</h3>
+                      <p class="projects__meta">Масса: 250 т | Срок: 45 дней</p>
+                      <span class="projects__tag">Монтаж ЧПУ</span>
+                      <span class="projects__more"> Смотреть проект → </span>
                     </div>
-                    <span class="stock__btn"> Подробнее </span>
                   </a>
-                  <a href="#" class="stock__card swiper-slide">
-                    <div class="stock__desc">
-                      <span class="stock__badge">Скидки</span>
-                      <h4>ДЕТСКИЙ ПРАЗДНИК</h4>
-                      <p>
-                        Скидка на детские торты при заказе комплекта с
-                        капкейками.
-                      </p>
+                  <a
+                    href="#"
+                    class="projects__card swiper-slide"
+                    style="background-image: url(img/main/bunnert.png)"
+                  >
+                    <div class="projects__content">
+                      <span class="projects__label">ПАО «Северсталь»</span>
+                      <h3 class="projects__name">Модернизация стана</h3>
+                      <p class="projects__meta">Масса: 250 т | Срок: 45 дней</p>
+                      <span class="projects__tag">Монтаж ЧПУ</span>
+                      <span class="projects__more"> Смотреть проект → </span>
                     </div>
-                    <span class="stock__btn"> Подробнее </span>
-                  </a>
-                  <a href="#" class="stock__card swiper-slide">
-                    <div class="stock__desc">
-                      <span class="stock__badge">Скидки</span>
-                      <h4>КОРПОРАТИВ</h4>
-                      <p>Особые условия для корпоративных заказов от 5 кг.</p>
-                    </div>
-                    <span class="stock__btn"> Подробнее </span>
                   </a>
                 </div>
               </div>
-              <div class="stock__pagination"></div>
-            </div>
-          </div>
-        </section>
-        <section class="services">
-          <div class="container">
-            <div
-              class="services__wrapp"
-              style="background-image: url(../img/main/services-back.png)"
-            >
-              <div class="services__top">
-                <p class="services__badge">Прачка-Подкова</p>
-                <h3>Услуги прачечной профессионального уровня</h3>
-                <p class="services__desc">
-                  Чистота и свежесть для вашего белья в Омске
-                </p>
-              </div>
-              <a href="prachka-podkova.ru"
-                ><svg
-                  width="19"
-                  height="19"
-                  viewBox="0 0 19 19"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
+              <div class="projects__nav">
+                <button
+                  class="projects__arrow projects__arrow--prev btn-reset"
+                  aria-label="Назад"
                 >
-                  <path
-                    d="M17.668 9.334C17.668 13.9367 13.9367 17.668 9.334 17.668M17.668 9.334C17.668 4.73126 13.9367 1 9.334 1M17.668 9.334H1M9.334 17.668C4.73126 17.668 1 13.9367 1 9.334M9.334 17.668C7.19402 15.421 6.0004 12.437 6.0004 9.334C6.0004 6.23104 7.19402 3.24697 9.334 1M9.334 17.668C11.474 15.421 12.6676 12.437 12.6676 9.334C12.6676 6.23104 11.474 3.24697 9.334 1M9.334 1C4.73126 1 1 4.73126 1 9.334"
-                    stroke="white"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                  /></svg
-                ><span>prachka-podkova.ru</span></a
-              >
+                  <svg
+                    width="15"
+                    height="14"
+                    viewBox="0 0 15 14"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M7.24818 1L1.41418 6.834L7.24818 12.668M1.41418 6.834H13.0822"
+                      stroke="#2B2D33"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+                <button
+                  class="projects__arrow projects__arrow--next btn-reset"
+                  aria-label="Вперёд"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M4.16602 10H15.834M10 15.834L15.834 10L10 4.16602"
+                      stroke="#2B2D33"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
             </div>
           </div>
         </section>
+        <section class="reasons">
+          <div class="container">
+            <div class="reasons__wrapp">
+              <div class="reasons__head">
+                <span class="reasons__overline">Почему мы</span>
+                <h2 class="reasons__title">Ваш надежный подрядчик</h2>
+              </div>
+              <div class="reasons__cards">
+                <div class="reasons__card">
+                  <div class="reasons__icon">
+                    <svg
+                      width="22"
+                      height="20"
+                      viewBox="0 0 22 20"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M15.0011 19V17C15.0011 15.9391 14.5797 14.9217 13.8295 14.1716C13.0792 13.4214 12.0618 13 11.0008 13H5.00032C3.93937 13 2.92187 13.4214 2.17167 14.1716C1.42146 14.9217 1 15.9391 1 17V19M15.0011 1.12793C15.8589 1.3503 16.6186 1.85119 17.161 2.55199C17.7033 3.25279 17.9976 4.11382 17.9976 4.99993C17.9976 5.88604 17.7033 6.74707 17.161 7.44787C16.6186 8.14867 15.8589 8.64956 15.0011 8.87193M21.0016 18.9999V16.9999C21.0009 16.1136 20.7059 15.2527 20.1629 14.5522C19.6199 13.8517 18.8596 13.3515 18.0014 13.1299M12.0009 5C12.0009 7.20914 10.2099 9 8.00056 9C5.79124 9 4.00024 7.20914 4.00024 5C4.00024 2.79086 5.79124 1 8.00056 1C10.2099 1 12.0009 2.79086 12.0009 5Z"
+                        stroke="#1F2029"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </div>
+                  <h3 class="reasons__card-title">Аттестованный персонал</h3>
+                  <p class="reasons__card-desc">
+                    Штатные квалифицированные сварщики, такелажники, монтажники
+                    и наладчики с актуальными допусками СРО.
+                  </p>
+                </div>
+                <div class="reasons__card">
+                  <div class="reasons__icon">
+                    <svg
+                      width="22"
+                      height="21"
+                      viewBox="0 0 22 21"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M15.0011 11.0004V15.0006M15.0011 5.00017C15.5316 5.00028 16.0402 5.21108 16.4152 5.58619L20.4156 9.58636C20.7907 9.96136 21.0015 10.47 21.0016 11.0004V18.0007C21.0016 18.5312 20.7909 19.0399 20.4158 19.415C20.0407 19.7901 19.5319 20.0008 19.0014 20.0008H3.00016C2.46968 20.0008 1.96094 19.7901 1.58583 19.415C1.21073 19.0399 1 18.5312 1 18.0007V11.0004C1.00011 10.47 1.21092 9.96136 1.58605 9.58636L5.58637 5.58619C5.96138 5.21108 6.47005 5.00028 7.00048 5.00017M15.0011 5.00017H7.00048M15.0011 5.00017V3.00008C15.0011 2.46963 14.7904 1.9609 14.4153 1.58581C14.0402 1.21072 13.5314 1 13.001 1H9.00064C8.47016 1 7.96142 1.21072 7.58631 1.58581C7.21121 1.9609 7.00048 2.46963 7.00048 3.00008V5.00017M1 13.0005H21.0016M7.00048 11.0004V15.0006"
+                        stroke="#1F2029"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </div>
+                  <h3 class="reasons__card-title">Универсальный опыт</h3>
+                  <p class="reasons__card-desc">
+                    Уверенно работаем как с отечественным, так и с
+                    высокотехнологичным импортным оборудованием.
+                  </p>
+                </div>
+                <div class="reasons__card reasons__card--blue">
+                  <div class="reasons__icon">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M11.1099 5.66406L12.8899 8.33606M12.1619 10.7881L8.83789 12.2121M17.9999 2L11.9399 3.515M1 1V17C1 17.5304 1.21071 18.0391 1.58579 18.4142C1.96086 18.7893 2.46957 19 3 19H19M12 4C12 5.10457 11.1046 6 10 6C8.89543 6 8 5.10457 8 4C8 2.89543 8.89543 2 10 2C11.1046 2 12 2.89543 12 4ZM16 10C16 11.1046 15.1046 12 14 12C12.8954 12 12 11.1046 12 10C12 8.89543 12.8954 8 14 8C15.1046 8 16 8.89543 16 10ZM9 13C9 14.1046 8.10457 15 7 15C5.89543 15 5 14.1046 5 13C5 11.8954 5.89543 11 7 11C8.10457 11 9 11.8954 9 13Z"
+                        stroke="white"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </div>
+                  <p class="reasons__card-text">
+                    Мы знаем, что «Силовые машины» работают более чем с 1600
+                    поставщиками на условиях долгосрочных контрактов. Будем рады
+                    стать частью вашей надежной кооперационной экосистемы.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="band">
+          <img src="img/main/bunnert.png" alt="" class="band__img-mobile" />
+          <div class="container">
+            <img src="img/main/bunnert.png" alt="" class="band__img" />
+          </div>
+        </section>
+        @include('partials/contacts.html')
       </main>
       @include('partials/footer.html')
     </div>

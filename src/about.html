@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru" class="page">
+  @include('partials/head.html')
+
+  <body class="page__body page-about page__body--hero">
+    <div class="site-container">
+      @include('partials/header.html')
+      <main class="main">
+        <section class="hero">
+          <div class="container">
+            <div class="hero__wrapp">
+              <p class="hero__badge">с 2009 года на рынке</p>
+              <h1>Невская Монтажная Компания — точность в каждом миллиметре</h1>
+              <p class="hero__desc">
+                Наша миссия — обеспечивать безопасный, быстрый и технологически
+                выверенный монтаж промышленного оборудования для бесперебойного
+                запуска крупнейших заводов России.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="history">
+          <div class="container">
+            <div class="history__wrapp">
+              <div class="history__title">
+                <p>История развития</p>
+                <h2>Путь надежности и компетенций</h2>
+              </div>
+              <div class="history__cards">
+                <div class="history__card">
+                  <p class="history__year">2009</p>
+                  <div class="history__bottom">
+                    <h3>Основание компании</h3>
+                    <p class="history__desc">
+                      Начало работы в Санкт-Петербурге, первый монтаж литейной
+                      линии.
+                    </p>
+                  </div>
+                </div>
+                <div class="history__card">
+                  <p class="history__year">2014</p>
+                  <div class="history__bottom">
+                    <h3>Выход на федеральный уровень</h3>
+                    <p class="history__desc">
+                      Получение лицензий СРО первого уровня, старт работы с
+                      Газпром нефть.
+                    </p>
+                  </div>
+                </div>
+                <div class="history__card">
+                  <p class="history__year">2019</p>
+                  <div class="history__bottom">
+                    <h3>Модернизация мощностей</h3>
+                    <p class="history__desc">
+                      Закупка собственного парка тяжелой такелажной техники и
+                      расширение штата ИТР.
+                    </p>
+                  </div>
+                </div>
+                <div class="history__card">
+                  <p class="history__year">2024</p>
+                  <div class="history__bottom">
+                    <h3>Кооперация и СРО высшего класса</h3>
+                    <p class="history__desc">
+                      Аттестация инженеров для работы на сложнейших
+                      турбогенераторах Силовых Машин.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="about-company">
+          <div class="container">
+            <div class="about-company__wrapp">
+              <div class="about-company__desc">
+                <h3>О компании</h3>
+                <p>
+                  Мы - команда профессионалов, объединивших опыт в области
+                  стратегии, дизайна и технологий. Наша миссия - создавать
+                  решения, которые повышают эффективность бизнеса и улучшают
+                  опыт взаимодействия с клиентами.
+                </p>
+                <p>
+                  Наша работа строится на принципах прозрачности,
+                  ответственности и долгосрочного партнёрства. Мы сопровождаем
+                  проекты на всех этапах - от концепции до запуска и дальнейшего
+                  развития.
+                </p>
+                <p>
+                  В нашей команде работают эксперты по продуктам, брендингу и
+                  цифровым платформам. Мы используем современные инструменты и
+                  методологии, чтобы обеспечить высокое качество и стабильность
+                  результатов.
+                </p>
+              </div>
+              <div class="about-company__media">
+                <div class="about-company__slider swiper">
+                  <div class="swiper-wrapper">
+                    <div class="about-company__slide swiper-slide">
+                      <img src="img/main/bunnert.png" alt="" />
+                    </div>
+                    <div class="about-company__slide swiper-slide">
+                      <img src="img/main/solutions.png" alt="" />
+                    </div>
+                    <div class="about-company__slide swiper-slide">
+                      <img src="img/icons/advantages.png" alt="" />
+                    </div>
+                  </div>
+                </div>
+                <div class="about-company__pagination"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        @include('partials/contacts.html')
+      </main>
+      @include('partials/footer.html')
+    </div>
+  </body>
+</html>

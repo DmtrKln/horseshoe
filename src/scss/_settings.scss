@@ -16,7 +16,7 @@ html {
   -webkit-text-size-adjust: 100%;
   color: #fafafa;
   line-height: 1.4;
-  background-color: var(--dark-grey);
+  background-color: #fff;
 }
 
 h1,
@@ -117,15 +117,13 @@ a {
   max-width: var(--container-width);
   width: 100%;
 
+  &.bunnert {
+    max-width: 1840px;
+  }
+
   &.relative {
     position: relative;
   }
-
-  // &.swiperContainer {
-  //   @include mobile {
-  //     padding: 0 !important;
-  //   }
-  // }
 }
 
 .js-focus-visible :focus:not(.focus-visible) {
@@ -158,5 +156,8 @@ a {
 
 .main {
   flex: 1 1 auto;
-  overflow: hidden;
+  // clip по горизонтали (гасит горизонтальный скролл от full-bleed секций),
+  // но по вертикали visible — чтобы выпадашка «Направление» не обрезалась
+  overflow-x: clip;
+  overflow-y: visible;
 }

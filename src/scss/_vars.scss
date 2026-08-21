@@ -1,22 +1,22 @@
 :root {
   // base
-  --content-width: 1592px;
+  --content-width: 1792px;
   --container-offset: 16px;
   --container-width: var(--content-width);
 
   // fonts
-  --font-family: "Manrope", sans-serif;
-  --second-family: "Montserrat", sans-serif;
-  --third-family: "Inter", sans-serif;
+  --font-family: "Inter", sans-serif;
+  --second-family: "Space Grotesk", sans-serif;
+  --third-family: "Manrope", sans-serif;
+  --font3: "Geist Mono", sans-serif;
+  --font4: "Montserrat", sans-serif;
+  --font5: "IBM Plex Mono", sans-serif;
 
   // colors
-
-  --beg: #fff3e5;
-  --dark-green: #424439;
-  --light-beg: #c5a46e;
-  --dark-grey: #202020;
-  --dark-beg: #c17d3e;
-  --medium-grey: #2a2a2a;
-  --white: #fff;
-  --light-grey: #595959;
+  --dark-blue: #0e2748;
+  --medium-blue: #18659b;
+  --grey: #7c868d;
+  --light-grey: #f4f1ec;
+  --light-blue: #1a6cff;
+  --dark: #2b2d33;
 }

@@ -1,120 +1,376 @@
 .footer {
-  margin-top: 120px;
+  margin-top: 90px;
 
-  @include mobile {
-    margin-top: 60px;
-    background: #2a2a2a;
-    border-radius: 40px 40px 0 0;
-  }
+  padding: 50px 0;
+  background: var(--dark);
 
-  &__wrapp {
-    display: flex;
-    flex-direction: column;
-    gap: 40px;
-    padding: 72px 164px 35px 164px;
-
-    background: var(--medium-grey);
-    border-radius: 200px 200px 0 0;
-
-    @include laptop {
-      padding: 60px 80px 35px;
-    }
-
-    @include mobile {
-      align-items: center;
-      border-radius: 40px 40px 0 0;
-      text-align: center;
-      gap: 30px;
-      padding: 40px 16px 28px;
-    }
-
-    h5 {
-      font-family: var(--font-family);
-      font-weight: 700;
-      font-size: 16px;
-      text-transform: uppercase;
-      color: var(--light-beg);
-
-      @include mobile {
-        font-size: 12px;
-      }
-    }
+  @include small-tablet {
+    padding: 32px 0;
+    margin-top: 44px;
   }
 
   &__top {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     gap: 40px;
-    flex-wrap: wrap;
+    padding: 48px 0 40px;
+
+    @include maxdesktop {
+      flex-direction: column;
+    }
 
     @include small-tablet {
-      gap: 28px;
-    }
-
-    @include mobile {
       flex-direction: column;
-      align-items: center;
       gap: 30px;
-    }
-
-    > a img {
-      width: 132px;
+      padding: 0 0 30px;
     }
   }
 
-  &__nav,
-  &__rental,
+  &__right {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+
+    gap: 28px;
+  }
+
+  &__left {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 104px;
+
+    @include small-tablet {
+      gap: 40px;
+    }
+  }
+
+  &__brand {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 40px;
+    box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.08);
+    border-radius: 16px;
+    background: #f5f6f8;
+
+    @include small-tablet {
+      padding: 18px 20px 30px 20px;
+      width: 100%;
+    }
+
+    @include mobile {
+      gap: 25px;
+      border-radius: 12px;
+    }
+  }
+
+  &__logo img {
+    display: block;
+    aspect-ratio: 130 / 140;
+
+    @include mobile {
+      aspect-ratio: 86 / 92;
+    }
+  }
+
+  &__brand-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    @include mobile {
+      gap: 4px;
+    }
+  }
+
+  &__company {
+    font-family: var(--third-family);
+    font-weight: 400;
+    font-size: 12px;
+    color: #111827;
+  }
+
+  &__reg {
+    display: flex;
+
+    gap: 12px;
+
+    @include mobile {
+      gap: 8px;
+    }
+
+    p {
+      font-family: var(--third-family);
+      font-weight: 400;
+      font-size: 12px;
+      color: #111827;
+
+      @include mobile {
+        font-size: 10px;
+        color: #606c7a;
+      }
+
+      &:first-child {
+        border-right: 1px solid #111827;
+        padding-right: 12px;
+
+        @include small-tablet {
+          border: none;
+        }
+        @include mobile {
+          padding-right: 8px;
+        }
+      }
+    }
+
+    @include small-tablet {
+      flex-direction: column;
+    }
+
+    @include mobile {
+      gap: 4px;
+    }
+  }
+
+  &__cta {
+    flex: 1;
+    display: flex;
+    max-width: 740px;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px;
+
+    box-shadow: 0 12px 28px -10px rgba(0, 0, 0, 0.25);
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--medium-blue);
+    border-radius: 16px;
+
+    @include small-tablet {
+      display: none;
+    }
+  }
+
+  &__cta-desc {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    p {
+      font-family: var(--font-family);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 150%;
+      color: rgba(255, 255, 255, 0.7);
+    }
+  }
+
+  &__cta-title {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 115%;
+    color: #fff;
+  }
+
+  &__cta-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    margin-top: 4px;
+    padding: 12px 20px;
+
+    background-color: #fff;
+    border-radius: 100px;
+    transition: 0.3s all ease;
+
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--medium-blue);
+
+    svg path {
+      transition: 0.3s all ease;
+    }
+
+    &:hover {
+      background: var(--light-blue);
+
+      color: #fff;
+
+      svg path {
+        stroke: #fff;
+      }
+    }
+    &:hover {
+      background: var(--dark);
+      color: var(--grey);
+
+      svg path {
+        stroke: var(--grey);
+      }
+    }
+  }
+
+  &__menu,
+  &__contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    @include small-tablet {
+      width: 100%;
+      padding-top: 0;
+    }
+
+    @include mobile {
+      gap: 12px;
+    }
+  }
+
+  &__contacts {
+    max-width: 222px;
+  }
+
+  &__col-title {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #fff;
+
+    @include mobile {
+      font-size: 14px;
+    }
+  }
+
+  &__menu {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    @include mobile {
+      gap: 12px;
+    }
+  }
+
+  &__menu ul {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    list-style: none;
+
+    @include mobile {
+      gap: 8px;
+    }
+  }
+
+  &__menu a {
+    font-family: var(--third-family);
+    font-weight: 500;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.7);
+
+    transition: 0.3s all ease;
+
+    &:hover {
+      color: #fff;
+    }
+  }
+
   &__contact {
     display: flex;
     flex-direction: column;
     gap: 16px;
 
-    font-family: var(--font-family);
-    font-weight: 700;
-    font-size: 14px;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: var(--white);
-
     @include mobile {
-      align-items: center;
       gap: 12px;
     }
+  }
 
-    ul {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      list-style: none;
+  &__contact-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    @include mobile {
+      gap: 2px;
     }
+  }
 
-    li {
-      font-weight: 400;
-      font-size: 15px;
-      letter-spacing: 0;
-      text-transform: none;
-      color: rgba(255, 255, 255, 0.6);
+  &__phone {
+    font-family: var(--third-family);
+    font-weight: 700;
+    font-size: 18px;
+    color: #fff;
+    transition: 0.3s all ease;
 
-      @include mobile {
-        font-size: 14px;
-      }
+    &:hover {
+      color: var(--medium-blue);
     }
+  }
 
-    a {
-      font-weight: 400;
-      font-size: 15px;
-      letter-spacing: 0;
-      text-transform: none;
-      color: rgba(255, 255, 255, 0.6);
-      transition: 0.2s color ease;
+  &__mail {
+    font-family: var(--third-family);
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--medium-blue);
+    transition: 0.3s all ease;
 
-      @include mobile {
-        font-size: 14px;
-      }
+    &:hover {
+      color: #fff;
+    }
+  }
 
-      &:hover {
-        color: var(--light-beg);
-      }
+  &__contact-sub {
+    font-family: var(--third-family);
+    font-weight: 400;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.4);
+
+    @include mobile {
+      font-size: 11px;
+    }
+  }
+
+  &__address {
+    font-family: var(--third-family);
+    font-weight: 400;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.7);
+
+    @include mobile {
+      font-size: 12px;
+    }
+  }
+
+  &__socials {
+    display: flex;
+    gap: 12px;
+
+    @include small-tablet {
+      margin-top: 10px;
+    }
+  }
+
+  &__social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+
+    color: #fff;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    transition: 0.3s all ease;
+
+    &:hover {
+      background: var(--medium-blue);
     }
   }
 
@@ -123,69 +379,47 @@
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 16px;
-    padding-top: 24px;
-    border-top: 1px solid #c17d3e;
+    gap: 12px;
+    padding: 36px 0 0 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
 
-    @include mobile {
+    @include small-tablet {
       flex-direction: column;
-      align-items: center;
-      gap: 16px;
-      text-align: center;
-
-      order: 2;
-    }
-
-    p,
-    a {
-      font-family: var(--font-family);
-      font-weight: 400;
-      font-size: 14px;
-      color: rgba(255, 255, 255, 0.5);
-      transition: 0.3s all ease;
-
-      &:hover {
-        color: var(--light-beg);
-      }
-
-      @include mobile {
-        order: 3;
-      }
+      align-items: flex-start;
+      padding-top: 14px;
     }
   }
 
-  &__social {
-    display: flex;
-    align-items: center;
-
-    gap: 16px;
+  &__copy {
+    font-family: var(--third-family);
+    font-weight: 400;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.4);
 
     @include mobile {
-      order: 1;
+      font-size: 11px;
     }
+  }
 
-    a {
-      display: flex;
+  &__legal {
+    display: flex;
+    gap: 28px;
 
-      border-radius: 16px;
-      fill: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.1);
+    @include small-tablet {
+      flex-direction: column;
+      gap: 8px;
+    }
+  }
 
-      justify-content: center;
-      align-items: center;
+  &__legal a {
+    font-family: var(--third-family);
+    font-weight: 400;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.4);
+    transition: 0.3s all ease;
 
-      width: 32px;
-      height: 32px;
-
-      svg path {
-        transition: 0.3s all ease;
-      }
-
-      &:hover {
-        svg path {
-          stroke: var(--light-beg);
-        }
-      }
+    &:hover {
+      color: var(--light-blue);
     }
   }
 }
