@@ -1,0 +1,405 @@
+.contacts {
+  padding-top: 90px;
+
+  @include mobile {
+    padding-top: 60px;
+  }
+
+  &__wrapp {
+    display: flex;
+    overflow: visible;
+    border: 1px solid #e5e7eb;
+    border-radius: 24px;
+
+    @include tablet {
+      flex-direction: column;
+    }
+
+    @include mobile {
+      border: none;
+    }
+  }
+
+  &__aside {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 48px;
+    width: 31%;
+    padding: 48px;
+
+    background: var(--dark-blue);
+    border-radius: 24px 0 0 24px;
+
+    @include tablet {
+      width: 100%;
+      border-radius: 24px 24px 0 0;
+    }
+
+    @include small-tablet {
+      gap: 104px;
+    }
+
+    @include mobile {
+      padding: 24px 8px;
+      position: relative;
+
+      border-radius: 0;
+
+      &::before {
+        content: "";
+
+        position: absolute;
+        top: 0;
+        right: 100%;
+        width: 100vw;
+        background: var(--dark-blue);
+        height: 100%;
+      }
+      &::after {
+        content: "";
+        position: absolute;
+        width: 100vw;
+        top: 0;
+        left: 100%;
+        background: var(--dark-blue);
+        height: 100%;
+      }
+    }
+  }
+
+  &__intro {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    @include mobile {
+      gap: 10px;
+    }
+  }
+
+  &__title {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 120%;
+    color: #fff;
+
+    @include mobile {
+      font-size: 22px;
+    }
+  }
+
+  &__desc {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--light-grey);
+
+    opacity: 0.8;
+
+    @include mobile {
+      line-height: 140%;
+    }
+  }
+
+  &__direct {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    @include mobile {
+      gap: 10px;
+    }
+  }
+
+  &__direct-label {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--grey);
+
+    @include mobile {
+      font-size: 14px;
+    }
+  }
+
+  &__direct-mail,
+  &__direct-tel {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 20px;
+    color: #fff;
+    transition: 0.3s all ease;
+
+    @include mobile {
+      font-size: 16px;
+    }
+
+    &:hover {
+      color: var(--dark);
+    }
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    background: #fff;
+    border-radius: 0 24px 24px 0;
+
+    @include tablet {
+      border-radius: 0 0 24px 24px;
+    }
+
+    @include mobile {
+      border-radius: 0;
+    }
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    border-bottom: 1px solid #e5e7eb;
+    padding: 32px 32px 58px;
+
+    border-bottom: 1px solid #e5e7eb;
+
+    @include mobile {
+      padding: 20px 4px;
+
+      gap: 4px;
+    }
+  }
+
+  &__num {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: var(--grey);
+  }
+
+  &__input {
+    border: none;
+    outline: none;
+    background: transparent;
+
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    color: #1c2530;
+
+    &::placeholder {
+      color: var(--grey);
+    }
+  }
+
+  &__check {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 62px 32px;
+    border-bottom: 1px solid rgba(14, 39, 72, 0.08);
+    cursor: pointer;
+
+    @include mobile {
+      gap: 10px;
+      padding: 20px 4px;
+    }
+
+    input {
+      position: absolute;
+      width: 0;
+      height: 0;
+      opacity: 0;
+    }
+
+    input:checked + .contacts__check-box {
+      background: var(--medium-blue);
+      border-color: var(--medium-blue);
+
+      svg {
+        opacity: 1;
+      }
+    }
+  }
+
+  &__check-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+
+    border: 1.5px solid rgba(14, 39, 72, 0.25);
+    border-radius: 6px;
+    transition: 0.2s all ease;
+
+    svg {
+      opacity: 0;
+      transition: 0.2s all ease;
+    }
+  }
+
+  &__check-text {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: var(--grey);
+  }
+
+  &__bottom {
+    display: flex;
+    align-items: stretch;
+
+    @include mobile {
+      flex-direction: column;
+    }
+  }
+
+  &__field--direction {
+    position: relative;
+    flex: 1;
+    justify-content: center;
+
+    &.is-open .contacts__select svg {
+      transform: rotate(180deg);
+    }
+  }
+
+  &__select {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-family: var(--font4);
+    font-weight: 600;
+    font-size: 18px;
+    color: var(--medium-blue);
+    cursor: pointer;
+
+    svg {
+      transition: transform 0.3s ease;
+    }
+  }
+
+  &__dropdown {
+    position: absolute;
+    top: calc(100% - 50px);
+    left: 44px;
+    right: 34px;
+    z-index: 20;
+
+    display: none;
+    flex-direction: column;
+
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 16px 40px rgba(11, 20, 34, 0.16);
+
+    @include small-tablet {
+      top: calc(100% - 15px);
+    }
+
+    @include mobile {
+      left: 20px;
+      right: 20px;
+    }
+  }
+
+  &__field--direction.is-open &__dropdown {
+    display: flex;
+  }
+
+  &__option {
+    padding: 12px 16px;
+    cursor: pointer;
+
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    transition: 0.3s all ease;
+    color: #1c2530;
+
+    &:hover {
+      color: var(--medium-blue);
+    }
+
+    &.is-selected {
+      font-weight: 600;
+      background: rgba(24, 101, 155, 0.06);
+      color: var(--medium-blue);
+    }
+  }
+
+  &__submit {
+    flex-shrink: 0;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    gap: 12px;
+    width: 546px;
+    padding: 24px;
+
+    background: var(--medium-blue);
+    border-bottom-right-radius: 24px;
+    transition: 0.3s all ease;
+
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 18px;
+    color: #fff;
+
+    &:hover {
+      background: var(--dark-blue);
+    }
+
+    @include laptop {
+      width: 446px;
+    }
+
+    @include maxdesktop {
+      width: 346px;
+    }
+    @include tablet {
+      width: 240px;
+    }
+
+    @include mobile {
+      width: 100%;
+      border-radius: 0;
+      padding: 32px;
+      position: relative;
+
+      &::before {
+        content: "";
+
+        position: absolute;
+        top: 0;
+        right: 100%;
+        width: 100vw;
+        background: var(--medium-blue);
+        height: 100%;
+      }
+      &::after {
+        content: "";
+        position: absolute;
+        width: 100vw;
+        top: 0;
+        left: 100%;
+        background: var(--medium-blue);
+        height: 100%;
+      }
+    }
+  }
+}

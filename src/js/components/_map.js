@@ -1,29 +1,29 @@
-document.querySelectorAll(".home-request__map").forEach((map) => {
-  const overlay = map.querySelector("button");
-  const frame = map.querySelector("iframe");
+if (document.querySelector(".map")) {
+  const mapContainer = document.querySelectorAll(".map");
 
-  const setMapActive = (active) => {
-    map.classList.toggle("is-active", active);
-    frame.tabIndex = active ? 0 : -1;
-  };
+  mapContainer.forEach((mapEl) => {
+    const overlay = mapEl.querySelector(".contact__overlay");
 
-  overlay.addEventListener("click", (event) => {
-    setMapActive(true);
-    if (event.detail === 0) frame.focus();
-  });
-
-  document.addEventListener("click", (event) => {
-    if (!map.contains(event.target)) setMapActive(false);
-  });
-
-  map.addEventListener("mouseleave", () => {
-    if (window.matchMedia("(min-width: 768px)").matches) setMapActive(false);
-  });
-
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && map.classList.contains("is-active")) {
-      setMapActive(false);
-      overlay.focus();
+    function lockMap() {
+      overlay.classList.remove("hidden");
     }
+
+    function unlockMap() {
+      overlay.classList.add("hidden");
+    }
+
+    overlay.addEventListener("click", unlockMap);
+
+    document.addEventListener("click", (e) => {
+      if (!mapEl.contains(e.target)) {
+        lockMap();
+      }
+    });
+
+    mapEl.addEventListener("mouseleave", () => {
+      if (window.innerWidth >= 768) {
+        lockMap();
+      }
+    });
   });
-});
+}

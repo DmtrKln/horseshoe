@@ -2,107 +2,121 @@
 <html lang="ru" class="page">
   @include('partials/head.html')
 
-  <body class="page__body page__body--menu">
+  <body class="page__body page-about page__body--hero">
     <div class="site-container">
-      @include('partials/header.html', {"headerClass": "white"})
-      <main class="main about-page">
-        <section class="about-page__intro">
+      @include('partials/header.html')
+      <main class="main">
+        <section class="hero">
           <div class="container">
-            <nav class="menu-table__breadcrumbs">
-              <a href="#">Главная</a>
-              <span>/</span>
-              <p>О нас</p>
-            </nav>
-
-            <div class="about-page__wrapp">
-              <div class="about-page__heading">
-                <h1>О нас</h1>
-                <p>Кухня, атмосфера и встречи в «Островок питания»</p>
+            <div class="hero__wrapp">
+              <p class="hero__badge">с 2009 года на рынке</p>
+              <h1>Невская Монтажная Компания — точность в каждом миллиметре</h1>
+              <p class="hero__desc">
+                Наша миссия — обеспечивать безопасный, быстрый и технологически
+                выверенный монтаж промышленного оборудования для бесперебойного
+                запуска крупнейших заводов России.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="history">
+          <div class="container">
+            <div class="history__wrapp">
+              <div class="history__title">
+                <p>История развития</p>
+                <h2>Путь надежности и компетенций</h2>
               </div>
-
-              <picture>
-                <source
-                  media="(max-width: 768px)"
-                  srcset="img/about/interior-mobile.jpg"
-                />
-                <img src="img/about/interior.jpg" />
-              </picture>
-
-              <div class="about-page__story">
-                <div>
-                  <p>
-                    Откройте для себя блюда изысканной кухни в Островок питании.
-                    Многие гости рекомендуют заказать неплохую утиную грудку,
-                    пельмени и щи. В «Островок питании» вам приготовят вкусные
-                    сырники, кекс и мороженое. Многие клиенты утверждают, что в
-                    этом месте неплохой чай, кофе или квас.
-                  </p>
-                  <p>
-                    Удобное расположение этого заведения позволяет легко
-                    добраться до него на любом виде транспорта. По мнению
-                    посетителей, персонал здесь гостеприимный. В этом кафе
-                    восхитительный сервис. Множество гостей отмечают, что цены
-                    здесь адекватные. Вы обязательно оцените впечатляющую
-                    атмосферу и превосходный интерьер.
-                  </p>
-                  <button class="btn-reset" type="button">
-                    Заказать банкет
-                  </button>
+              <div class="history__cards">
+                <div class="history__card">
+                  <p class="history__year">2009</p>
+                  <div class="history__bottom">
+                    <h3>Основание компании</h3>
+                    <p class="history__desc">
+                      Начало работы в Санкт-Петербурге, первый монтаж литейной
+                      линии.
+                    </p>
+                  </div>
                 </div>
-
-                <picture>
-                  <source
-                    media="(max-width: 768px)"
-                    srcset="img/about/details-mobile.jpg"
-                  />
-                  <img src="img/about/details.jpg" />
-                </picture>
+                <div class="history__card">
+                  <p class="history__year">2014</p>
+                  <div class="history__bottom">
+                    <h3>Выход на федеральный уровень</h3>
+                    <p class="history__desc">
+                      Получение лицензий СРО первого уровня, старт работы с
+                      Газпром нефть.
+                    </p>
+                  </div>
+                </div>
+                <div class="history__card">
+                  <p class="history__year">2019</p>
+                  <div class="history__bottom">
+                    <h3>Модернизация мощностей</h3>
+                    <p class="history__desc">
+                      Закупка собственного парка тяжелой такелажной техники и
+                      расширение штата ИТР.
+                    </p>
+                  </div>
+                </div>
+                <div class="history__card">
+                  <p class="history__year">2024</p>
+                  <div class="history__bottom">
+                    <h3>Кооперация и СРО высшего класса</h3>
+                    <p class="history__desc">
+                      Аттестация инженеров для работы на сложнейших
+                      турбогенераторах Силовых Машин.
+                    </p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
         </section>
-
-        <section class="about-page__features">
+        <section class="about-company">
           <div class="container">
-            <h2>Для хороших встреч</h2>
-            <div class="about-page__cards">
-              <div>
-                <h3>Отличная еда</h3>
+            <div class="about-company__wrapp">
+              <div class="about-company__desc">
+                <h3>О компании</h3>
                 <p>
-                  Здесь вас ждут самые вкусные европейские, средиземно-морские,
-                  итальянские и французские закуски, вторые блюда и десерты
+                  Мы - команда профессионалов, объединивших опыт в области
+                  стратегии, дизайна и технологий. Наша миссия - создавать
+                  решения, которые повышают эффективность бизнеса и улучшают
+                  опыт взаимодействия с клиентами.
+                </p>
+                <p>
+                  Наша работа строится на принципах прозрачности,
+                  ответственности и долгосрочного партнёрства. Мы сопровождаем
+                  проекты на всех этапах - от концепции до запуска и дальнейшего
+                  развития.
+                </p>
+                <p>
+                  В нашей команде работают эксперты по продуктам, брендингу и
+                  цифровым платформам. Мы используем современные инструменты и
+                  методологии, чтобы обеспечить высокое качество и стабильность
+                  результатов.
                 </p>
               </div>
-              <div>
-                <h3>Мероприятия</h3>
-                <p>
-                  Мы проводим Юбилеи, корпоративы, музыкальные шоу-программы, и
-                  также мы приглашаем вас на бизнес-ланч
-                </p>
-              </div>
-              <div>
-                <h3>Живая музыка</h3>
-                <p>
-                  Наши артисты всегда рады для вас выступить! Вас ждут лучшие
-                  программы, живая музыка и музыкальные номера!
-                </p>
-              </div>
-              <div>
-                <h3>Доставка</h3>
-                <p>
-                  Быстрая доставка вкусных и различных блюд. Доставка бесплатная
-                  при заказе от 1000 руб.
-                </p>
+              <div class="about-company__media">
+                <div class="about-company__slider swiper">
+                  <div class="swiper-wrapper">
+                    <div class="about-company__slide swiper-slide">
+                      <img src="img/main/bunnert.png" alt="" />
+                    </div>
+                    <div class="about-company__slide swiper-slide">
+                      <img src="img/main/solutions.png" alt="" />
+                    </div>
+                    <div class="about-company__slide swiper-slide">
+                      <img src="img/icons/advantages.png" alt="" />
+                    </div>
+                  </div>
+                </div>
+                <div class="about-company__pagination"></div>
               </div>
             </div>
           </div>
         </section>
-
-        @include('partials/request.html')
+        @include('partials/contacts.html')
       </main>
       @include('partials/footer.html')
     </div>
-
-    @include('partials/modals.html')
   </body>
 </html>

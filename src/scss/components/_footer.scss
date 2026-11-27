@@ -1,205 +1,425 @@
 .footer {
-  margin-top: 120px;
-  padding: 64px 0;
-  background: var(--blsck);
-  color: #fff;
+  margin-top: 90px;
+
+  padding: 50px 0;
+  background: var(--dark);
 
   @include small-tablet {
-    margin-top: 94px;
-    padding: 24px 0;
-  }
-
-  &__wrapp {
-    display: flex;
-    flex-direction: column;
+    padding: 32px 0;
+    margin-top: 44px;
   }
 
   &__top {
     display: flex;
-    align-items: flex-start;
-    gap: calc(30.5% - 246px);
-    padding: 40px 0 82px;
-    border-top: 1px solid #374151;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 48px 0 40px;
 
-    @include tablet {
-      gap: 30px;
+    @include maxdesktop {
+      flex-direction: column;
     }
 
     @include small-tablet {
       flex-direction: column;
-      gap: 53px;
-      padding: 0;
-      border: 0;
+      gap: 30px;
+      padding: 0 0 30px;
     }
   }
 
-  &__logo {
-    flex-shrink: 0;
-    width: 246px;
-    max-width: 100%;
-
-    @include small-tablet {
-      align-self: center;
-    }
-
-    > img {
-      display: block;
-      width: 100%;
-      height: 104px;
-      object-fit: contain;
-    }
-  }
-
-  &__info {
+  &__right {
     display: flex;
     flex: 1;
-    flex-direction: column;
-    gap: 50px;
-    max-width: 836px;
     min-width: 0;
-    padding-top: 5px;
+
+    gap: 28px;
+  }
+
+  &__left {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 104px;
 
     @include small-tablet {
-      flex: none;
+      gap: 40px;
+    }
+  }
+
+  &__brand {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 40px;
+    box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.08);
+    border-radius: 16px;
+    background: #f5f6f8;
+
+    @include small-tablet {
+      padding: 18px 20px 30px 20px;
       width: 100%;
-      gap: 30px;
+    }
+
+    @include mobile {
+      gap: 25px;
+      border-radius: 12px;
+    }
+  }
+
+  &__logo img {
+    display: block;
+    aspect-ratio: 130 / 140;
+
+    @include mobile {
+      aspect-ratio: 86 / 92;
+    }
+  }
+
+  &__brand-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    @include mobile {
+      gap: 4px;
+    }
+  }
+
+  &__company {
+    font-family: var(--third-family);
+    font-weight: 400;
+    font-size: 12px;
+    color: #111827;
+  }
+
+  &__reg {
+    display: flex;
+
+    gap: 12px;
+
+    @include mobile {
+      gap: 8px;
+    }
+
+    p {
+      font-family: var(--third-family);
+      font-weight: 400;
+      font-size: 12px;
+      color: #111827;
+
+      @include mobile {
+        font-size: 10px;
+        color: #606c7a;
+      }
+
+      &:first-child {
+        border-right: 1px solid #111827;
+        padding-right: 12px;
+
+        @include small-tablet {
+          border: none;
+        }
+        @include mobile {
+          padding-right: 8px;
+        }
+      }
+    }
+
+    @include small-tablet {
+      flex-direction: column;
+    }
+
+    @include mobile {
+      gap: 4px;
+    }
+  }
+
+  &__cta {
+    flex: 1;
+    display: flex;
+    max-width: 740px;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px;
+
+    box-shadow: 0 12px 28px -10px rgba(0, 0, 0, 0.25);
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--medium-blue);
+    border-radius: 16px;
+
+    @include small-tablet {
+      display: none;
+    }
+  }
+
+  &__cta-desc {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    p {
+      font-family: var(--font-family);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 150%;
+      color: rgba(255, 255, 255, 0.7);
+    }
+  }
+
+  &__cta-title {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 115%;
+    color: #fff;
+  }
+
+  &__cta-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    margin-top: 4px;
+    padding: 12px 20px;
+
+    background-color: #fff;
+    border-radius: 100px;
+    transition: 0.3s all ease;
+
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--medium-blue);
+
+    svg path {
+      transition: 0.3s all ease;
+    }
+
+    &:hover {
+      background: var(--light-blue);
+
+      color: #fff;
+
+      svg path {
+        stroke: #fff;
+      }
+    }
+    &:hover {
+      background: var(--dark);
+      color: var(--grey);
+
+      svg path {
+        stroke: var(--grey);
+      }
+    }
+  }
+
+  &__menu,
+  &__contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    @include small-tablet {
+      width: 100%;
       padding-top: 0;
     }
 
-    > h2 {
-      font-family: "Bounded Variable", var(--second-family);
-      font-size: 40px;
-      font-weight: 566;
-      line-height: 1.15;
-
-      @include mobile {
-        font-size: 20px;
-      }
+    @include mobile {
+      gap: 12px;
     }
   }
 
-  &__columns {
-    display: flex;
-    gap: 30px 24px;
+  &__contacts {
+    max-width: 222px;
+  }
 
-    @include tablet {
-      flex-wrap: wrap;
+  &__col-title {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #fff;
+
+    @include mobile {
+      font-size: 14px;
     }
+  }
+
+  &__menu {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    @include mobile {
+      gap: 12px;
+    }
+  }
+
+  &__menu ul {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    list-style: none;
+
+    @include mobile {
+      gap: 8px;
+    }
+  }
+
+  &__menu a {
+    font-family: var(--third-family);
+    font-weight: 500;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.7);
+
+    transition: 0.3s all ease;
+
+    &:hover {
+      color: #fff;
+    }
+  }
+
+  &__contact {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    @include mobile {
+      gap: 12px;
+    }
+  }
+
+  &__contact-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    @include mobile {
+      gap: 2px;
+    }
+  }
+
+  &__phone {
+    font-family: var(--third-family);
+    font-weight: 700;
+    font-size: 18px;
+    color: #fff;
+    transition: 0.3s all ease;
+
+    &:hover {
+      color: var(--medium-blue);
+    }
+  }
+
+  &__mail {
+    font-family: var(--third-family);
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--medium-blue);
+    transition: 0.3s all ease;
+
+    &:hover {
+      color: #fff;
+    }
+  }
+
+  &__contact-sub {
+    font-family: var(--third-family);
+    font-weight: 400;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.4);
+
+    @include mobile {
+      font-size: 11px;
+    }
+  }
+
+  &__address {
+    font-family: var(--third-family);
+    font-weight: 400;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.7);
+
+    @include mobile {
+      font-size: 12px;
+    }
+  }
+
+  &__socials {
+    display: flex;
+    gap: 12px;
 
     @include small-tablet {
-      flex-wrap: nowrap;
-      flex-direction: column;
-      gap: 30px;
+      margin-top: 10px;
     }
+  }
 
-    > div {
-      display: flex;
-      flex: 1;
-      flex-direction: column;
-      gap: 12px;
-      min-width: 0;
+  &__social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
 
-      @include small-tablet {
-        width: 100%;
-      }
-    }
+    color: #fff;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    transition: 0.3s all ease;
 
-    h3 {
-      font-family: "Bounded Variable", var(--second-family);
-      font-size: 14px;
-      font-weight: 466;
-      line-height: 17px;
-    }
-
-    ul {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    li a {
-      color: #9ca3af;
-    }
-
-    a,
-    address {
-      font-family: var(--font-family);
-      font-size: 14px;
-      line-height: 1.5;
-    }
-
-    address {
-      flex-shrink: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 25px;
-      width: 240px;
-      margin-left: 12px;
-      color: #e5e7eb;
-      font-style: normal;
-
-      @include tablet {
-        width: 100%;
-        margin-left: 0;
-      }
-
-      > div {
-        position: relative;
-        display: flex;
-        flex-direction: column;
-        gap: 12px;
-        padding-left: 30px;
-      }
-
-      svg {
-        position: absolute;
-        top: 2px;
-        left: 0;
-        color: #9ca3af;
-      }
-
-      a {
-        color: inherit;
-      }
+    &:hover {
+      background: var(--medium-blue);
     }
   }
 
   &__bottom {
     display: flex;
+    align-items: center;
     justify-content: space-between;
-    gap: 30px;
-    padding-top: 40px;
-    border-top: 1px solid #374151;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 36px 0 0 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
 
     @include small-tablet {
       flex-direction: column;
-      gap: 12px;
-      padding-top: 55px;
-      border: 0;
-    }
-
-    > p {
-      font-size: 16px;
-      font-weight: 600;
-      line-height: 1.25;
-    }
-
-    > a {
-      align-self: flex-start;
-      color: #9ca3af;
-      font-size: 12px;
-      line-height: 15px;
+      align-items: flex-start;
+      padding-top: 14px;
     }
   }
 
-  &__columns a,
-  &__bottom a {
-    display: block;
-    width: fit-content;
-    @include link-underline;
+  &__copy {
+    font-family: var(--third-family);
+    font-weight: 400;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.4);
 
-    &:is(:hover, :focus-visible)::after {
-      transform: scaleX(1);
+    @include mobile {
+      font-size: 11px;
+    }
+  }
+
+  &__legal {
+    display: flex;
+    gap: 28px;
+
+    @include small-tablet {
+      flex-direction: column;
+      gap: 8px;
+    }
+  }
+
+  &__legal a {
+    font-family: var(--third-family);
+    font-weight: 400;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.4);
+    transition: 0.3s all ease;
+
+    &:hover {
+      color: var(--light-blue);
     }
   }
 }

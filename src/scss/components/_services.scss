@@ -1,0 +1,224 @@
+.header:has(+ main .services-title) {
+  margin-top: 20px;
+
+  @include tablet {
+    margin: 0;
+  }
+}
+.services-title {
+  margin-top: 116px;
+  padding: 80px 0 160px 0;
+
+  @include mobile {
+    margin-top: 60px;
+
+    padding: 40px 0;
+  }
+
+  &__wrapp {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    @include mobile {
+      gap: 16px;
+    }
+
+    h1 {
+      font-family: var(--second-family);
+      font-weight: 700;
+      font-size: 56px;
+      line-height: 115%;
+      max-width: 800px;
+      color: #fff;
+
+      @include mobile {
+        font-size: 28px;
+        line-height: 120%;
+      }
+    }
+
+    p {
+      font-family: var(--font-family);
+      font-weight: 400;
+      font-size: 20px;
+      line-height: 160%;
+      color: var(--light-grey);
+      opacity: 0.9;
+      max-width: 800px;
+
+      @include mobile {
+        font-size: 16px;
+      }
+    }
+  }
+}
+
+.cards {
+  padding-top: 50px;
+
+  background-color: var(--light-grey);
+
+  @include mobile {
+    padding-top: 60px;
+  }
+
+  &__wrapp {
+    display: flex;
+    flex-direction: column;
+    counter-reset: cards;
+    gap: 64px;
+
+    @include mobile {
+      gap: 30px;
+    }
+  }
+
+  &__card {
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    gap: 48px;
+    counter-increment: cards;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 24px;
+    background-color: #fff;
+
+    @include tablet {
+      padding: 0;
+      flex-direction: column;
+    }
+    @include small-tablet {
+      gap: 20px;
+    }
+
+    img {
+      width: calc(30% - 24px);
+      border-radius: 16px;
+      aspect-ratio: 480 / 360;
+
+      @include tablet {
+        border-radius: 16px 16px 0 0;
+        max-height: 300px;
+        width: 100%;
+      }
+      @include mobile {
+        height: 180px;
+        aspect-ratio: 328 / 180;
+      }
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    @include tablet {
+      padding: 0 40px 40px 40px;
+    }
+    @include small-tablet {
+      padding: 0 20px 20px 20px;
+    }
+
+    @include mobile {
+      gap: 16px;
+    }
+
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+      @include mobile {
+        gap: 8px;
+      }
+
+      li {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        font-family: var(--font-family);
+        font-weight: 500;
+        font-size: 18px;
+        color: #1c2530;
+
+        @include mobile {
+          font-size: 13px;
+          text-overflow: ellipsis;
+          gap: 8px;
+        }
+      }
+    }
+  }
+  .cards__item::before {
+    content: counter(cards, decimal-leading-zero);
+  }
+
+  &__top {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    @include mobile {
+      gap: 6px;
+    }
+
+    h2 {
+      font-family: var(--second-family);
+      font-weight: 700;
+      font-size: 32px;
+      color: #1c2530;
+
+      @include mobile {
+        font-size: 20px;
+      }
+    }
+  }
+
+  &__chapter {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--medium-blue);
+
+    @include mobile {
+      font-size: 12px;
+    }
+    span {
+      font-family: var(--second-family);
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--medium-blue);
+
+      @include mobile {
+        font-size: 12px;
+      }
+    }
+  }
+
+  &__desc {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    color: var(--grey);
+
+    @include mobile {
+      font-size: 16px;
+    }
+  }
+}
+.cards + .contacts {
+  background: var(--light-grey);
+  padding-bottom: 90px;
+
+  @include mobile {
+    padding-bottom: 44px;
+  }
+}
+body.page-services .footer {
+  margin-top: 0;
+}
