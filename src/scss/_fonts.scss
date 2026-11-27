@@ -1,3 +1,104 @@
+/* ===== Montserrat ===== */
+@font-face {
+  font-family: "Montserrat";
+  src:
+    local("Montserrat Regular"),
+    local("Montserrat-Regular"),
+    url("../fonts/Montserrat-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src:
+    local("Montserrat Medium"),
+    local("Montserrat-Medium"),
+    url("../fonts/Montserrat-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src:
+    local("Montserrat SemiBold"),
+    local("Montserrat-SemiBold"),
+    url("../fonts/Montserrat-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src:
+    local("Montserrat Bold"),
+    local("Montserrat-Bold"),
+    url("../fonts/Montserrat-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ===== Bounded ===== */
+@font-face {
+  font-family: "Bounded";
+  src:
+    local("Bounded Light"),
+    local("Bounded-Light"),
+    url("../fonts/Bounded-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bounded";
+  src:
+    local("Bounded Regular"),
+    local("Bounded-Regular"),
+    url("../fonts/Bounded-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bounded";
+  src:
+    local("Bounded Medium"),
+    local("Bounded-Medium"),
+    url("../fonts/Bounded-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bounded";
+  src:
+    local("Bounded SemiBold"),
+    local("Bounded-SemiBold"),
+    url("../fonts/Bounded-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bounded";
+  src:
+    local("Bounded Bold"),
+    local("Bounded-Bold"),
+    url("../fonts/Bounded-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bounded Variable";
+  src: url("../fonts/Bounded-Variable.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* ===== Inter ===== */
 @font-face {
   font-family: "Inter";
@@ -6,16 +107,6 @@
     local("Inter-Regular"),
     url("../fonts/Inter-Regular.woff2") format("woff2");
   font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Inter";
-  src:
-    local("Inter Medium"),
-    local("Inter-Medium"),
-    url("../fonts/Inter-Medium.woff2") format("woff2");
-  font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
@@ -39,113 +130,27 @@
   font-style: normal;
   font-display: swap;
 }
-@font-face {
-  font-family: "Inter";
-  src:
-    local("Inter ExtraBold"),
-    local("Inter-ExtraBold"),
-    url("../fonts/Inter-ExtraBold.woff2") format("woff2");
-  font-weight: 800;
-  font-style: normal;
-  font-display: swap;
-}
 
-/* ===== Space Grotesk ===== */
+/* ===== Bad Script ===== */
 @font-face {
-  font-family: "Space Grotesk";
+  font-family: "Bad Script";
   src:
-    local("Space Grotesk Medium"),
-    local("SpaceGrotesk-Medium"),
-    url("../fonts/SpaceGrotesk-Medium.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Space Grotesk";
-  src:
-    local("Space Grotesk Bold"),
-    local("SpaceGrotesk-Bold"),
-    url("../fonts/SpaceGrotesk-Bold.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-/* ===== Manrope ===== */
-@font-face {
-  font-family: "Manrope";
-  src:
-    local("Manrope Regular"),
-    local("Manrope-Regular"),
-    url("../fonts/Manrope-Regular.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Manrope";
-  src:
-    local("Manrope Medium"),
-    local("Manrope-Medium"),
-    url("../fonts/Manrope-Medium.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Manrope";
-  src:
-    local("Manrope SemiBold"),
-    local("Manrope-SemiBold"),
-    url("../fonts/Manrope-SemiBold.woff2") format("woff2");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Manrope";
-  src:
-    local("Manrope Bold"),
-    local("Manrope-Bold"),
-    url("../fonts/Manrope-Bold.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-/* ===== Geist Mono ===== */
-@font-face {
-  font-family: "Geist Mono";
-  src:
-    local("Geist Mono"),
-    local("GeistMono-Regular"),
-    url("../fonts/GeistMono-Regular.woff2") format("woff2");
+    local("Bad Script Regular"),
+    local("BadScript-Regular"),
+    url("../fonts/BadScript-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
-/* ===== Montserrat ===== */
+/* ===== Cormorant Garamond ===== */
 @font-face {
-  font-family: "Montserrat";
+  font-family: "Cormorant Garamond";
   src:
-    local("Montserrat Bold"),
-    local("Montserrat-Bold"),
-    url("../fonts/Montserrat-Bold.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-/* ===== IBM Plex Mono ===== */
-@font-face {
-  font-family: "IBM Plex Mono";
-  src:
-    local("IBM Plex Mono Bold"),
-    local("IBMPlexMono-Bold"),
-    url("../fonts/IBMPlexMono-Bold.woff2") format("woff2");
-  font-weight: 700;
+    local("Cormorant Garamond Regular"),
+    local("CormorantGaramond-Regular"),
+    url("../fonts/CormorantGaramond-Regular.woff2") format("woff2");
+  font-weight: 400;
   font-style: normal;
   font-display: swap;
 }

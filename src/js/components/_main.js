@@ -1,89 +1,102 @@
-const bookNow = document.querySelector(".bunnert__book-now");
-
-document.addEventListener("click", (events) => {
-  const bunnertBookBtn = events.target.closest(".bunnert__book-btn");
-  if (bunnertBookBtn) {
-    bookNow.classList.toggle("active");
-  } else if (!events.target.closest(".bunnert__book-now")) {
-    bookNow.classList.remove("active");
+const scrollToSection = () => {
+  const section = window.location.hash.slice(1);
+  if (section) {
+    document.getElementsByClassName(section)[0]?.scrollIntoView();
   }
-});
-
-const closeAllDropdowns = () => {
-  document
-    .querySelectorAll(".bunnert__dropdown.active")
-    .forEach((d) => d.classList.remove("active"));
-  document
-    .querySelectorAll(".bunnert__book-now-column.open")
-    .forEach((c) => c.classList.remove("open"));
 };
 
-document.querySelectorAll(".bunnert__book-now-column").forEach((column) => {
-  const trigger = column.querySelector(".bunnert__field");
-  const dropdown = column.querySelector(".bunnert__dropdown");
-  const valueSpan = trigger?.querySelector("span");
-  if (!trigger || !dropdown) return;
+window.addEventListener("load", scrollToSection);
+window.addEventListener("hashchange", scrollToSection);
 
-  trigger.addEventListener("click", () => {
-    const isOpen = dropdown.classList.contains("active");
-    closeAllDropdowns();
-    if (!isOpen) {
-      dropdown.classList.add("active");
-      column.classList.add("open");
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+  link.addEventListener("click", (event) => {
+    if (link.getAttribute("href") === "#") {
+      event.preventDefault();
+      return;
     }
-  });
 
-  dropdown.addEventListener("click", (e) => {
-    const li = e.target.closest("li");
-    const day = e.target.closest(".bunnert__calendar-day");
-
-    if (li) {
-      const text = li.querySelector("span")?.textContent.trim();
-      if (text && valueSpan) valueSpan.textContent = text;
-      dropdown
-        .querySelectorAll("li")
-        .forEach((x) => x.classList.remove("selected"));
-      li.classList.add("selected");
-      closeAllDropdowns();
-    } else if (day) {
-      const text = day.getAttribute("data-date");
-      if (text && valueSpan) valueSpan.textContent = text;
-      dropdown
-        .querySelectorAll(".bunnert__calendar-day")
-        .forEach((x) => x.classList.remove("selected"));
-      day.classList.add("selected");
-      closeAllDropdowns();
-    }
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey)
+      return;
+    if (link.hash === window.location.hash) scrollToSection();
   });
 });
 
-document.addEventListener("click", (e) => {
-  if (!e.target.closest(".bunnert__book-now-column")) {
-    closeAllDropdowns();
-  }
-});
+const bannerSwiper = document.querySelector(".bunnert .swiper");
 
-if (document.querySelector(".slider__wrapp")) {
-  new Swiper(".slider__wrapp", {
+if (bannerSwiper && window.Swiper) {
+  new window.Swiper(bannerSwiper, {
     loop: true,
-    spaceBetween: 100,
-    slidesPerView: 1,
+    allowTouchMove: false,
+    a11y: false,
+    autoplay: { delay: 4000, disableOnInteraction: false },
     pagination: {
-      el: ".slider__pagination",
+      el: ".swiper-pagination",
       clickable: true,
-      bulletClass: "slider__bullet",
-      bulletActiveClass: "slider__bullet--active",
-      renderBullet: (index, className) =>
-        `<span class="${className}">${index + 1}</span>`,
+      bulletElement: "button",
     },
   });
 }
 
-Fancybox.bind("[data-fancybox]", {
-  Toolbar: {
-    display: ["counter", "zoom", "colose"],
-  },
-  Thumbs: {
-    autoStart: false,
-  },
+const menuSlider = document.querySelector(".home-menu__slider");
+
+if (menuSlider && window.Swiper) {
+  const smallTablet = window.matchMedia("(max-width: 768px)");
+  let menuSwiper;
+
+  const updateMenuSlider = () => {
+    if (smallTablet.matches) {
+      menuSwiper = new window.Swiper(menuSlider, {
+        spaceBetween: 16,
+        loop: true,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+          bulletElement: "button",
+        },
+      });
+    } else {
+      menuSwiper?.destroy(true, true);
+    }
+  };
+
+  smallTablet.addEventListener("change", updateMenuSlider);
+  updateMenuSlider();
+}
+
+const offers = document.querySelector(".home-offers");
+
+if (offers && window.Swiper) {
+  new window.Swiper(offers.querySelector(".swiper"), {
+    spaceBetween: 24,
+    loop: true,
+    navigation: {
+      prevEl: offers.querySelector(".home-offers__nav button:first-child"),
+      nextEl: offers.querySelector(".home-offers__nav button:last-child"),
+    },
+  });
+}
+
+const menuCards = document.querySelector(".menu__slider");
+const moreDishes = document.querySelector(".menu__actions > a:first-child");
+
+moreDishes?.addEventListener("click", (event) => {
+  if (window.matchMedia("(max-width: 768px)").matches && !menuCards.classList.contains("expanded")) {
+    event.preventDefault();
+    menuCards.classList.add("expanded");
+  }
+});
+
+const faqQuestions = document.querySelectorAll(".home-faq__question");
+
+faqQuestions.forEach((question) => {
+  question.addEventListener("click", () => {
+    const opening = !question.parentElement.classList.contains("active");
+
+    faqQuestions.forEach((item) => {
+      item.parentElement.classList.toggle(
+        "active",
+        opening && item === question,
+      );
+    });
+  });
 });

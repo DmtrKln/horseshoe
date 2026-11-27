@@ -4,385 +4,383 @@
 
   <body class="page__body page__body--hero">
     <div class="site-container">
-      @include('partials/header.html')
+      @include('partials/header.html', {"headerClass": ""})
       <main class="main">
-        <section class="bunnert">
-          <div class="container bunnert">
-            <div
-              class="bunnert__wrapp"
-              style="
-                background:
-                  linear-gradient(180deg, rgba(0, 0, 0, 0) 9.46%, #000 91.11%),
-                  url(img/main/bunnert.png);
-                background-repeat: no-repeat;
-                background-size: cover;
-                background-position: center;
-              "
-            >
-              <div class="bunnert__content">
-                <div class="bunnert__text">
-                  <div class="bunnert__top">
-                    <h1 class="bunnert__title">
-                      Комплексный монтаж и пусконаладка оборудования
-                    </h1>
-                    <p class="bunnert__desc">
-                      От заливки фундаментов до сдачи агрегатов под нагрузку.
-                      Ваш надежный партнер для тяжелой промышленности.
-                    </p>
-                  </div>
-                  <a href="#" class="bunnert__btn">
-                    <span>Узнать больше</span>
-                    <svg
-                      width="16"
-                      height="16"
-                      viewBox="0 0 16 16"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M3.33282 7.99999H12.6672M8.00002 12.6672L12.6672 7.99999L8.00002 3.33279"
-                        stroke="#1A6CFF"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                      />
-                    </svg>
-                  </a>
-                </div>
-                <div class="bunnert__badge">
-                  <p class="bunnert__badge-num">15+ ЛЕТ</p>
-                  <p class="bunnert__badge-text">
-                    Опыт работы в тяжелой индустрии
+        <section class="bunnert home">
+          <div class="swiper">
+            <div class="swiper-wrapper">
+              <div
+                class="bunnert__slide swiper-slide"
+                style="
+                  --bg-desctop: url(../img/main/bunnert.png);
+                  --bg-mobile: url(../img/main/bunnert-mobile.png);
+                "
+              ></div>
+              <div
+                class="bunnert__slide swiper-slide"
+                style="
+                  --bg-desctop: url(../img/main/bunnert.png);
+                  --bg-mobile: url(../img/main/bunnert-mobile.png);
+                "
+              ></div>
+              <div
+                class="bunnert__slide swiper-slide"
+                style="
+                  --bg-desctop: url(../img/main/bunnert.png);
+                  --bg-mobile: url(../img/main/bunnert-mobile.png);
+                "
+              ></div>
+              <div
+                class="bunnert__slide swiper-slide"
+                style="
+                  --bg-desctop: url(../img/main/bunnert.png);
+                  --bg-mobile: url(../img/main/bunnert-mobile.png);
+                "
+              ></div>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+          <div class="container">
+            <div class="bunnert__wrapp">
+              <div class="bunnert__top">
+                <p>Ресторан & Доставка</p>
+                <div class="bunnert__info">
+                  <h1>Вкус незабываемых моментов</h1>
+                  <p>
+                    Доверьте нам организацию вашего идеального банкета или
+                    закажите доставку ресторанных блюд к вашему столу.
                   </p>
                 </div>
               </div>
+              <div class="bunnert__bottom">
+                <button class="btn-reset" type="button" data-dialog="banquet">
+                  Заказать Банкет
+                </button>
+                <a href="#">Посмотреть меню</a>
+              </div>
             </div>
           </div>
         </section>
-        <section class="advantages">
+        <section class="about-main about">
           <div class="container">
-            <div class="advantages__wrapp">
-              <a href="#" class="advantages__card">
-                <div class="advantages__info">
-                  <h3 class="advantages__num">450+ проектов</h3>
-                  <p class="advantages__desc">
-                    Успешный монтаж турбин, прессов, прокатных станов и доменных
-                    печей по всей стране.
-                  </p>
-                </div>
-                <div class="advantages__bottom">
-                  <img
-                    src="img/icons/advantages.png"
-                    alt=""
-                    class="advantages__img"
-                  />
-                  <span class="advantages__arrow" aria-label="Подробнее">
-                    <svg
-                      width="18"
-                      height="18"
-                      viewBox="0 0 18 18"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M3.74951 8.99999H14.2507M9.00011 14.2506L14.2507 8.99999L9.00011 3.74939"
-                        stroke="white"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                      />
-                    </svg>
-                  </span>
-                </div>
-              </a>
-              <a href="#" class="advantages__card">
-                <div class="advantages__info">
-                  <h3 class="advantages__num">100% гарантия</h3>
-                  <p class="advantages__desc">
-                    Полный комплекс разрешительной документации, допуски СРО
-                    первого уровня и строгий контроль качества СМР.
-                  </p>
-                </div>
-                <div class="advantages__bottom">
-                  <span class="advantages__arrow" aria-label="Подробнее">
-                    <svg
-                      width="18"
-                      height="18"
-                      viewBox="0 0 18 18"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M3.74951 8.99999H14.2507M9.00011 14.2506L14.2507 8.99999L9.00011 3.74939"
-                        stroke="white"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                      />
-                    </svg>
-                  </span>
-                </div>
-              </a>
-            </div>
-          </div>
-        </section>
-        <section class="solutions">
-          <div class="container">
-            <div class="solutions__wrapp">
-              <div class="solutions__head">
-                <h2 class="solutions__title">
-                  Комплексные промышленные решения
-                </h2>
-                <a href="#" class="solutions__all">Все услуги</a>
+            <div class="about-main__wrapp">
+              <div class="about-main__img">
+                <img src="img/main/about-main-right.png" alt="" />
+                <img src="img/main/about-main-left.png" alt="" />
               </div>
-              <div class="solutions__cards">
-                <a href="#" class="solutions__card">
-                  <img
-                    src="img/main/solutions.png"
-                    alt=""
-                    class="solutions__img"
-                  />
-                  <div class="solutions__body">
-                    <h3 class="solutions__card-title">
-                      Монтаж и демонтаж оборудования
-                    </h3>
-                    <p class="solutions__card-desc">
-                      Монтаж металлорежущего и кузнечно-прессового оборудования,
-                      установка обрабатывающих центров с ЧПУ и литейных линий.
-                    </p>
-                    <span class="solutions__more">
-                      Подробнее
-                      <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 16 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          d="M3.333 8h9.334M8 3.333 12.667 8 8 12.667"
-                          stroke="currentColor"
-                          stroke-width="1.5"
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                        />
-                      </svg>
-                    </span>
-                  </div>
-                </a>
-                <a href="#" class="solutions__card">
-                  <img
-                    src="img/main/solutions.png"
-                    alt=""
-                    class="solutions__img"
-                  />
-                  <div class="solutions__body">
-                    <h3 class="solutions__card-title">
-                      Монтаж и демонтаж оборудования
-                    </h3>
-                    <p class="solutions__card-desc">
-                      Монтаж металлорежущего и кузнечно-прессового оборудования,
-                      установка обрабатывающих центров с ЧПУ и литейных линий.
-                    </p>
-                    <span class="solutions__more">
-                      Подробнее
-                      <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 16 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          d="M3.333 8h9.334M8 3.333 12.667 8 8 12.667"
-                          stroke="currentColor"
-                          stroke-width="1.5"
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                        />
-                      </svg>
-                    </span>
-                  </div>
-                </a>
-                <a href="#" class="solutions__card">
-                  <img
-                    src="img/main/solutions.png"
-                    alt=""
-                    class="solutions__img"
-                  />
-                  <div class="solutions__body">
-                    <h3 class="solutions__card-title">
-                      Монтаж и демонтаж оборудования
-                    </h3>
-                    <p class="solutions__card-desc">
-                      Монтаж металлорежущего и кузнечно-прессового оборудования,
-                      установка обрабатывающих центров с ЧПУ и литейных линий.
-                    </p>
-                    <span class="solutions__more">
-                      Подробнее
-                      <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 16 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          d="M3.333 8h9.334M8 3.333 12.667 8 8 12.667"
-                          stroke="currentColor"
-                          stroke-width="1.5"
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                        />
-                      </svg>
-                    </span>
-                  </div>
-                </a>
-                <a href="#" class="solutions__card">
-                  <img
-                    src="img/main/solutions.png"
-                    alt=""
-                    class="solutions__img"
-                  />
-                  <div class="solutions__body">
-                    <h3 class="solutions__card-title">
-                      Монтаж и демонтаж оборудования
-                    </h3>
-                    <p class="solutions__card-desc">
-                      Монтаж металлорежущего и кузнечно-прессового оборудования,
-                      установка обрабатывающих центров с ЧПУ и литейных линий.
-                    </p>
-                    <span class="solutions__more"> Подробнее → </span>
-                  </div>
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
-        <section class="marquee">
-          <div class="marquee__track">
-            <div class="marquee__group">
-              <span class="marquee__item">Монтаж оборудования</span>
-              <span class="marquee__sep">✦</span>
-              <span class="marquee__item">Пусконаладка</span>
-              <span class="marquee__sep">✦</span>
-              <span class="marquee__item">Допуски СРО</span>
-              <span class="marquee__sep">✦</span>
-              <span class="marquee__item">Такелажные работы</span>
-              <span class="marquee__sep">✦</span>
-              <span class="marquee__item">100% гарантия качества</span>
-              <span class="marquee__sep">✦</span>
-            </div>
-            <div class="marquee__group" aria-hidden="true">
-              <span class="marquee__item">Монтаж оборудования</span>
-              <span class="marquee__sep">✦</span>
-              <span class="marquee__item">Пусконаладка</span>
-              <span class="marquee__sep">✦</span>
-              <span class="marquee__item">Допуски СРО</span>
-              <span class="marquee__sep">✦</span>
-              <span class="marquee__item">Такелажные работы</span>
-              <span class="marquee__sep">✦</span>
-              <span class="marquee__item">100% гарантия качества</span>
-              <span class="marquee__sep">✦</span>
-            </div>
-            <div class="marquee__group" aria-hidden="true">
-              <span class="marquee__item">Монтаж оборудования</span>
-              <span class="marquee__sep">✦</span>
-              <span class="marquee__item">Пусконаладка</span>
-              <span class="marquee__sep">✦</span>
-              <span class="marquee__item">Допуски СРО</span>
-              <span class="marquee__sep">✦</span>
-              <span class="marquee__item">Такелажные работы</span>
-              <span class="marquee__sep">✦</span>
-              <span class="marquee__item">100% гарантия качества</span>
-              <span class="marquee__sep">✦</span>
-            </div>
-            <div class="marquee__group" aria-hidden="true">
-              <span class="marquee__item">Монтаж оборудования</span>
-              <span class="marquee__sep">✦</span>
-              <span class="marquee__item">Пусконаладка</span>
-              <span class="marquee__sep">✦</span>
-              <span class="marquee__item">Допуски СРО</span>
-              <span class="marquee__sep">✦</span>
-              <span class="marquee__item">Такелажные работы</span>
-              <span class="marquee__sep">✦</span>
-              <span class="marquee__item">100% гарантия качества</span>
-              <span class="marquee__sep">✦</span>
-            </div>
-          </div>
-        </section>
-        <section class="projects">
-          <div class="container">
-            <div class="projects__wrapp">
-              <div class="projects__head">
-                <h2 class="projects__title">Реализованные проекты</h2>
-                <a href="#" class="projects__all">Все проекты</a>
-              </div>
-              <div class="projects__slider swiper">
-                <div class="swiper-wrapper">
-                  <a
-                    href="#"
-                    class="projects__card swiper-slide"
-                    style="background-image: url(img/main/bunnert.png)"
-                  >
-                    <div class="projects__content">
-                      <p class="projects__label">Газпром нефть</p>
-                      <h3 class="projects__name">Модернизация стана</h3>
-                      <p class="projects__meta">Масса: 250 т | Срок: 45 дней</p>
-                      <div class="projects__btns"></div>
-                      <p class="projects__tag">Монтаж ЧПУ</p>
-                      <span class="projects__more"> Смотреть проект → </span>
-                    </div>
-                  </a>
-                  <a
-                    href="#"
-                    class="projects__card swiper-slide"
-                    style="background-image: url(img/main/bunnert.png)"
-                  >
-                    <div class="projects__content">
-                      <span class="projects__label">НЛМК</span>
-                      <h3 class="projects__name">Модернизация стана</h3>
-                      <p class="projects__meta">Масса: 250 т | Срок: 45 дней</p>
-                      <span class="projects__tag">Монтаж ЧПУ</span>
-                      <span class="projects__more"> Смотреть проект → </span>
-                    </div>
-                  </a>
-                  <a
-                    href="#"
-                    class="projects__card swiper-slide"
-                    style="background-image: url(img/main/bunnert.png)"
-                  >
-                    <div class="projects__content">
-                      <span class="projects__label">ПАО «Северсталь»</span>
-                      <h3 class="projects__name">Модернизация стана</h3>
-                      <p class="projects__meta">Масса: 250 т | Срок: 45 дней</p>
-                      <span class="projects__tag">Монтаж ЧПУ</span>
-                      <span class="projects__more"> Смотреть проект → </span>
-                    </div>
-                  </a>
+              <div class="about-main__info">
+                <div class="about-main__title">
+                  <h2>О нас</h2>
+                  <p>Еда как искусство повседневности</p>
                 </div>
-              </div>
-              <div class="projects__nav">
-                <button
-                  class="projects__arrow projects__arrow--prev btn-reset"
-                  aria-label="Назад"
-                >
-                  <svg
-                    width="15"
-                    height="14"
-                    viewBox="0 0 15 14"
+                <p>
+                  Откройте для себя блюда изысканной кухни в Островок питании.
+                  Многие гости рекомендуют заказать неплохую утиную грудку,
+                  пельмени и щи. В "Островок питании" вам приготовят вкусные
+                  сырники, кекс и мороженое. Многие клиенты утверждают, что в
+                  этом месте неплохой чай, кофе или квас.<br />Удобное
+                  расположение этого заведения позволяет легко добраться до него
+                  на любом виде транспорта. По мнению посетителей, персонал
+                  здесь гостеприимный. В этом кафе восхитительный сервис.
+                  Множество гостей отмечают, что цены здесь адекватные. Вы
+                  обязательно оцените впечатляющую атмосферу и превосходный
+                  интерьер.
+                </p>
+                <a href="#"
+                  ><span>Ознакомиться с меню</span
+                  ><svg
+                    width="6"
+                    height="9"
+                    viewBox="0 0 6 9"
                     fill="none"
                     xmlns="http://www.w3.org/2000/svg"
                   >
                     <path
-                      d="M7.24818 1L1.41418 6.834L7.24818 12.668M1.41418 6.834H13.0822"
-                      stroke="#2B2D33"
+                      d="M1 8L4.5 4.5L1 1"
                       stroke-width="2"
                       stroke-linecap="round"
-                    />
-                  </svg>
-                </button>
-                <button
-                  class="projects__arrow projects__arrow--next btn-reset"
-                  aria-label="Вперёд"
-                >
+                      stroke="white"
+                    /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="set-lunch lunch">
+          <div class="container">
+            <div class="set-lunch__wrapp">
+              <div class="set-lunch__title">
+                <h2>Комплексный обед</h2>
+                <p>
+                  Уважительные и достойные варианты для поминальных мероприятий
+                </p>
+              </div>
+              <div class="set-lunch__cards">
+                <a href="#" class="set-lunch__card">
+                  <p class="set-lunch__badge">VIP</p>
+                  <p class="set-lunch__price">1200 ₽/чел.</p>
+                  <p class="set-lunch__desc">Состав комплекса уточняется</p>
+                  <span>Подробнее</span>
+                </a>
+                <a href="#" class="set-lunch__card">
+                  <p class="set-lunch__badge">VIP</p>
+                  <p class="set-lunch__price">1200 ₽/чел.</p>
+                  <p class="set-lunch__desc">Состав комплекса уточняется</p>
+                  <span>Подробнее</span>
+                </a>
+                <a href="#" class="set-lunch__card">
+                  <p class="set-lunch__badge">VIP</p>
+                  <p class="set-lunch__price">1200 ₽/чел.</p>
+                  <p class="set-lunch__desc">Состав комплекса уточняется</p>
+                  <span>Подробнее</span>
+                </a>
+              </div>
+              <button class="set-lunch__consult btn-reset">
+                <div class="set-lunch__consult-info">
+                  <h3>Поддержка в трудные моменты</h3>
+                  <p>
+                    Уточните состав комплекса и детали заказа на консультации.
+                  </p>
+                </div>
+                <span>Консультация</span>
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="menu-promo">
+          <div class="container">
+            <div
+              class="menu-promo__wrapp"
+              style="--bg-menu-promo: url(../img/main/promo-desktop.jpg)"
+            >
+              <h2>Скидка 20% на основное меню</h2>
+              <p>
+                в нашем кафе работает скидка на основное меню с 10:00 до 18:00
+              </p>
+              <a href="#">Смотреть меню</a>
+            </div>
+          </div>
+        </section>
+        <section class="home-menu menu">
+          <div class="container">
+            <div class="home-menu__wrapp">
+              <h2>Меню</h2>
+              <div class="home-menu__slider swiper">
+                <div class="swiper-wrapper">
+                  <div class="home-menu__card swiper-slide">
+                    <picture>
+                      <source
+                        media="(max-width: 768px)"
+                        srcset="img/main/dish-mobile.jpg"
+                      />
+                      <img src="img/main/dish-1.jpg" />
+                    </picture>
+                    <span>Хит</span>
+                    <div class="home-menu__info">
+                      <div>
+                        <h3>Галантин из нежной курочки с шампиньонами</h3>
+                        <p>
+                          Фаршированная рыбным фаршем, подаётся в банкетном
+                          исполнении. Вес в готовом виде от 1800 г.
+                        </p>
+                      </div>
+                      <p>
+                        <span>1200 гр.</span
+                        ><span>1799 <span>руб.</span><span>₽</span></span>
+                      </p>
+                      <button class="btn-reset main-delivery" type="button">
+                        Заказать
+                      </button>
+                    </div>
+                  </div>
+                  <div class="home-menu__card swiper-slide">
+                    <picture>
+                      <source
+                        media="(max-width: 768px)"
+                        srcset="img/main/dish-mobile.jpg"
+                      />
+                      <img src="img/main/dish-1.jpg" />
+                    </picture>
+                    <span>Хит</span>
+                    <div class="home-menu__info">
+                      <div>
+                        <h3>Галантин из нежной курочки с шампиньонами</h3>
+                        <p>
+                          Фаршированная рыбным фаршем, подаётся в банкетном
+                          исполнении. Вес в готовом виде от 1800 г.
+                        </p>
+                      </div>
+                      <p>
+                        <span>1200 гр.</span
+                        ><span>1799 <span>руб.</span><span>₽</span></span>
+                      </p>
+                      <button class="btn-reset main-delivery" type="button">
+                        Заказать
+                      </button>
+                    </div>
+                  </div>
+                  <div class="home-menu__card swiper-slide">
+                    <picture>
+                      <source
+                        media="(max-width: 768px)"
+                        srcset="img/main/dish-mobile.jpg"
+                      />
+                      <img src="img/main/dish-1.jpg" />
+                    </picture>
+                    <span>Хит</span>
+                    <div class="home-menu__info">
+                      <div>
+                        <h3>Галантин из нежной курочки c шампиньонами</h3>
+                        <p>
+                          Фаршированная рыбным фаршем, подаётся в банкетном
+                          исполнении. Вес в готовом виде от 1800 г.
+                        </p>
+                      </div>
+                      <p>
+                        <span>1200 гр.</span
+                        ><span>1799 <span>руб.</span><span>₽</span></span>
+                      </p>
+                      <button class="btn-reset main-delivery" type="button">
+                        Заказать
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-pagination"></div>
+              </div>
+              <a href="#">Смотреть всё меню</a>
+            </div>
+          </div>
+        </section>
+        <section class="home-faq">
+          <div class="container">
+            <div class="home-faq__wrapp">
+              <div class="home-faq__title">
+                <p>Вопросы и ответы</p>
+                <h2>Часто задаваемые вопросы</h2>
+              </div>
+              <div class="home-faq__items">
+                <div class="home-faq__item active">
+                  <div class="home-faq__question">
+                    Какое максимальное количество гостей вы можете принять?
+                  </div>
+                  <div class="home-faq__answer">
+                    <div>
+                      <p>
+                        Мы готовы организовать мероприятие любого масштаба. Наш
+                        банкетный зал подходит как для камерных торжеств на
+                        10–15 человек, так и для крупных корпоративов и свадеб.
+                        Для больших компаний у нас предусмотрено специальное
+                        меню для мероприятий с особыми условиями.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="home-faq__item">
+                  <div class="home-faq__question">
+                    Можно ли прийти на дегустацию перед заказом банкета?
+                  </div>
+                  <div class="home-faq__answer">
+                    <div>
+                      <p>
+                        Чтобы уточнить возможность дегустации, свяжитесь с нами
+                        по телефону или оставьте заявку.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="home-faq__item">
+                  <div class="home-faq__question">
+                    Предоставляете ли вы услуги выездного кейтеринга?
+                  </div>
+                  <div class="home-faq__answer">
+                    <div>
+                      <p>
+                        Уточните условия выездного обслуживания по телефону или
+                        через форму заявки.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="home-faq__item">
+                  <div class="home-faq__question">
+                    Можно ли изменить состав поминального обеда?
+                  </div>
+                  <div class="home-faq__answer">
+                    <div>
+                      <p>
+                        Возможность изменить состав комплекса можно уточнить на
+                        консультации.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="home-faq__item">
+                  <div class="home-faq__question">
+                    Как забронировать дату и внести предоплату?
+                  </div>
+                  <div class="home-faq__answer">
+                    <div>
+                      <p>
+                        Свяжитесь с нами, чтобы уточнить свободные даты и
+                        условия предоплаты.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="home-offers offers">
+          <div class="container">
+            <div class="home-offers__wrapp">
+              <div class="home-offers__box">
+                <div class="home-offers__title">
+                  <h2>Акции и скидки</h2>
+                  <p>Любимые блюда — с приятной выгодой в «Островке».</p>
+                </div>
+                <div class="home-offers__slider swiper">
+                  <div class="swiper-wrapper">
+                    <div class="home-offers__card swiper-slide">
+                      <picture>
+                        <source srcset="img/main/offers-mobile.jpg" />
+                        <img src="img/main/offers-desktop.jpg" />
+                      </picture>
+                      <div>
+                        <div class="home-offers__info">
+                          <h3>
+                            Закажите нашей вкусной еды на 3000 и получите
+                            подарочный сертификат!
+                          </h3>
+                          <p>Акция</p>
+                        </div>
+                        <p>с 26 Августа по 31 Ноября</p>
+                        <a href="#">Смотреть меню</a>
+                      </div>
+                    </div>
+                    <div class="home-offers__card swiper-slide">
+                      <picture>
+                        <source srcset="img/main/offers-mobile.jpg" />
+                        <img src="img/main/offers-desktop.jpg" />
+                      </picture>
+                      <div>
+                        <div class="home-offers__info">
+                          <h3>
+                            Закажите нашей вкусной еды на 3000 и получите
+                            подарочный сертификат!
+                          </h3>
+                          <p>Акция</p>
+                        </div>
+                        <p>с 26 Августа по 31 Ноября</p>
+                        <a href="#">Смотреть меню</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="home-offers__nav">
+                <button class="btn-reset" type="button">
                   <svg
                     width="20"
                     height="20"
@@ -391,10 +389,26 @@
                     xmlns="http://www.w3.org/2000/svg"
                   >
                     <path
-                      d="M4.16602 10H15.834M10 15.834L15.834 10L10 4.16602"
-                      stroke="#2B2D33"
+                      d="M12.5 15L7.5 10L12.5 5"
                       stroke-width="2"
                       stroke-linecap="round"
+                      stroke="#1E1E22"
+                    />
+                  </svg>
+                </button>
+                <button class="btn-reset" type="button">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M7.5 15L12.5 10L7.5 5"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke="#1E1E22"
                     />
                   </svg>
                 </button>
@@ -402,96 +416,11 @@
             </div>
           </div>
         </section>
-        <section class="reasons">
-          <div class="container">
-            <div class="reasons__wrapp">
-              <div class="reasons__head">
-                <span class="reasons__overline">Почему мы</span>
-                <h2 class="reasons__title">Ваш надежный подрядчик</h2>
-              </div>
-              <div class="reasons__cards">
-                <div class="reasons__card">
-                  <div class="reasons__icon">
-                    <svg
-                      width="22"
-                      height="20"
-                      viewBox="0 0 22 20"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M15.0011 19V17C15.0011 15.9391 14.5797 14.9217 13.8295 14.1716C13.0792 13.4214 12.0618 13 11.0008 13H5.00032C3.93937 13 2.92187 13.4214 2.17167 14.1716C1.42146 14.9217 1 15.9391 1 17V19M15.0011 1.12793C15.8589 1.3503 16.6186 1.85119 17.161 2.55199C17.7033 3.25279 17.9976 4.11382 17.9976 4.99993C17.9976 5.88604 17.7033 6.74707 17.161 7.44787C16.6186 8.14867 15.8589 8.64956 15.0011 8.87193M21.0016 18.9999V16.9999C21.0009 16.1136 20.7059 15.2527 20.1629 14.5522C19.6199 13.8517 18.8596 13.3515 18.0014 13.1299M12.0009 5C12.0009 7.20914 10.2099 9 8.00056 9C5.79124 9 4.00024 7.20914 4.00024 5C4.00024 2.79086 5.79124 1 8.00056 1C10.2099 1 12.0009 2.79086 12.0009 5Z"
-                        stroke="#1F2029"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                      />
-                    </svg>
-                  </div>
-                  <h3 class="reasons__card-title">Аттестованный персонал</h3>
-                  <p class="reasons__card-desc">
-                    Штатные квалифицированные сварщики, такелажники, монтажники
-                    и наладчики с актуальными допусками СРО.
-                  </p>
-                </div>
-                <div class="reasons__card">
-                  <div class="reasons__icon">
-                    <svg
-                      width="22"
-                      height="21"
-                      viewBox="0 0 22 21"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M15.0011 11.0004V15.0006M15.0011 5.00017C15.5316 5.00028 16.0402 5.21108 16.4152 5.58619L20.4156 9.58636C20.7907 9.96136 21.0015 10.47 21.0016 11.0004V18.0007C21.0016 18.5312 20.7909 19.0399 20.4158 19.415C20.0407 19.7901 19.5319 20.0008 19.0014 20.0008H3.00016C2.46968 20.0008 1.96094 19.7901 1.58583 19.415C1.21073 19.0399 1 18.5312 1 18.0007V11.0004C1.00011 10.47 1.21092 9.96136 1.58605 9.58636L5.58637 5.58619C5.96138 5.21108 6.47005 5.00028 7.00048 5.00017M15.0011 5.00017H7.00048M15.0011 5.00017V3.00008C15.0011 2.46963 14.7904 1.9609 14.4153 1.58581C14.0402 1.21072 13.5314 1 13.001 1H9.00064C8.47016 1 7.96142 1.21072 7.58631 1.58581C7.21121 1.9609 7.00048 2.46963 7.00048 3.00008V5.00017M1 13.0005H21.0016M7.00048 11.0004V15.0006"
-                        stroke="#1F2029"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                      />
-                    </svg>
-                  </div>
-                  <h3 class="reasons__card-title">Универсальный опыт</h3>
-                  <p class="reasons__card-desc">
-                    Уверенно работаем как с отечественным, так и с
-                    высокотехнологичным импортным оборудованием.
-                  </p>
-                </div>
-                <div class="reasons__card reasons__card--blue">
-                  <div class="reasons__icon">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 20 20"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M11.1099 5.66406L12.8899 8.33606M12.1619 10.7881L8.83789 12.2121M17.9999 2L11.9399 3.515M1 1V17C1 17.5304 1.21071 18.0391 1.58579 18.4142C1.96086 18.7893 2.46957 19 3 19H19M12 4C12 5.10457 11.1046 6 10 6C8.89543 6 8 5.10457 8 4C8 2.89543 8.89543 2 10 2C11.1046 2 12 2.89543 12 4ZM16 10C16 11.1046 15.1046 12 14 12C12.8954 12 12 11.1046 12 10C12 8.89543 12.8954 8 14 8C15.1046 8 16 8.89543 16 10ZM9 13C9 14.1046 8.10457 15 7 15C5.89543 15 5 14.1046 5 13C5 11.8954 5.89543 11 7 11C8.10457 11 9 11.8954 9 13Z"
-                        stroke="white"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                      />
-                    </svg>
-                  </div>
-                  <p class="reasons__card-text">
-                    Мы знаем, что «Силовые машины» работают более чем с 1600
-                    поставщиками на условиях долгосрочных контрактов. Будем рады
-                    стать частью вашей надежной кооперационной экосистемы.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        <section class="band">
-          <img src="img/main/bunnert.png" alt="" class="band__img-mobile" />
-          <div class="container">
-            <img src="img/main/bunnert.png" alt="" class="band__img" />
-          </div>
-        </section>
-        @include('partials/contacts.html')
+        @include('partials/request.html')
       </main>
       @include('partials/footer.html')
     </div>
+
+    @include('partials/modals.html')
   </body>
 </html>

@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru" class="page">
+  @include('partials/head.html')
+
+  <body class="page__body page__body--menu">
+    <div class="site-container">
+      @include('partials/header.html', {"headerClass": "white"})
+      <main class="main menu-page">
+        <section class="menu">
+          <div class="container">
+            <div class="menu__wrapp">
+              <div class="menu__top">
+                <nav class="menu-table__breadcrumbs">
+                  <a href="#">Главная</a>
+                  <span>/</span>
+                  <h1>Меню</h1>
+                </nav>
+                <div class="menu__categories">
+                  <a class="active" href="#">Банкетное меню</a>
+                  <a href="#">Поминальный обед</a>
+                  <a href="#">Кейтеринг</a>
+                  <a href="#">Комплексный обед</a>
+                </div>
+              </div>
+              <div class="menu__slider">
+                <div class="menu__card">
+                  <picture>
+                    <source
+                      media="(max-width: 768px)"
+                      srcset="img/menu/dish-mobile.jpg"
+                    />
+                    <img src="img/main/dish-1.jpg" alt="" />
+                  </picture>
+                  <div class="menu__info">
+                    <div>
+                      <h2>
+                        Галантин из&#8203; нежной курочки с&#8203; шампиньонами
+                      </h2>
+                      <p>
+                        Фаршированная рыбным фаршем, подаётся в банкетном
+                        исполнении. Вес в готовом виде от 1800 г.
+                      </p>
+                    </div>
+                    <p><span>1200 гр.</span><span>1799 руб.</span></p>
+                    <button class="btn-reset main-delivery" type="button">
+                      Заказать
+                    </button>
+                  </div>
+                </div>
+                <div class="menu__card">
+                  <picture>
+                    <img src="img/main/dish-2.jpg" alt="" />
+                  </picture>
+                  <div class="menu__info">
+                    <div>
+                      <h2>Щука фаршированная</h2>
+                      <p>
+                        Фаршированная рыбным фаршем, подаётся в банкетном
+                        исполнении. Вес в готовом виде от 1800 г.
+                      </p>
+                    </div>
+                    <p><span>100 гр.</span><span>329 руб.</span></p>
+                    <button class="btn-reset" type="button">Заказать</button>
+                  </div>
+                </div>
+                <div class="menu__card">
+                  <picture>
+                    <img src="img/main/dish-3.jpg" alt="" />
+                  </picture>
+                  <div class="menu__info">
+                    <div>
+                      <h2>Закуска «Деревенская»</h2>
+                      <p>
+                        Сало, сельдь, лук маринованный, корнишоны, капуста
+                        квашенная, картофельные дольки, опята маринованные.
+                      </p>
+                    </div>
+                    <p><span>400 гр.</span><span>810 руб.</span></p>
+                    <button class="btn-reset" type="button">Заказать</button>
+                  </div>
+                </div>
+                <div class="menu__card">
+                  <picture>
+                    <img src="img/menu/dish-4.jpg" alt="" />
+                  </picture>
+                  <div class="menu__info">
+                    <div>
+                      <h2>Сало по-Деревенски</h2>
+                      <p>Сало, горчица, картофель отварной, зелень</p>
+                    </div>
+                    <p><span>150 / 100 гр.</span><span>520 руб.</span></p>
+                    <button class="btn-reset main-delivery" type="button">
+                      Заказать
+                    </button>
+                  </div>
+                </div>
+                <div class="menu__card">
+                  <picture>
+                    <img src="img/menu/dish-5.jpg" alt="" />
+                  </picture>
+                  <div class="menu__info">
+                    <div>
+                      <h2>Селёдочка по-Домашнему</h2>
+                      <p>
+                        Сельдь, лук маринованный, картофель отварной, лимон,
+                        зелень
+                      </p>
+                    </div>
+                    <p><span>330 гр.</span><span>680 руб.</span></p>
+                    <button class="btn-reset main-delivery" type="button">
+                      Заказать
+                    </button>
+                  </div>
+                </div>
+                <div class="menu__card">
+                  <picture>
+                    <img src="img/menu/dish-6.jpg" alt="" />
+                  </picture>
+                  <div class="menu__info">
+                    <div>
+                      <h2>Рулетики с ветчиной и сыром</h2>
+                      <p>Ветчина, сливочный сыр, чеснок, зелень, майонез</p>
+                    </div>
+                    <p><span>12 шт.</span><span>890 руб.</span></p>
+                    <button class="btn-reset main-delivery" type="button">
+                      Заказать
+                    </button>
+                  </div>
+                </div>
+                <div class="menu__card">
+                  <picture>
+                    <img src="img/menu/dish-7.jpg" alt="" />
+                  </picture>
+                  <div class="menu__info">
+                    <div>
+                      <h2>Рулетики из говяжьего языка</h2>
+                      <p>
+                        С начинкой из сыра, грибов и зелени в сметанном соусе
+                      </p>
+                    </div>
+                    <p><span>10 шт.</span><span>1340 руб.</span></p>
+                    <button class="btn-reset main-delivery" type="button">
+                      Заказать
+                    </button>
+                  </div>
+                </div>
+                <div class="menu__card">
+                  <picture>
+                    <img src="img/menu/dish-8.jpg" alt="" />
+                  </picture>
+                  <div class="menu__info">
+                    <div>
+                      <h2>Рулетики по-грузински</h2>
+                      <p>
+                        Рулетики из баклажанов с начинкой из сыра, с добавлением
+                        чеснока и грецкого ореха
+                      </p>
+                    </div>
+                    <p><span>10 шт.</span><span>1220 руб.</span></p>
+                    <button class="btn-reset" type="button">Заказать</button>
+                  </div>
+                </div>
+              </div>
+              <div class="menu__actions">
+                <a href="#">Показать больше</a>
+                <a href="#">Скачать все меню</a>
+              </div>
+            </div>
+          </div>
+        </section>
+        @include('partials/request.html')
+      </main>
+      @include('partials/footer.html')
+    </div>
+
+    @include('partials/modals.html')
+  </body>
+</html>
